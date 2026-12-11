@@ -23,7 +23,35 @@
   .paper-exit h2{font-size:12pt;margin:0 0 2mm}
   .paper-exit p{margin:0 0 2mm}
 }
-</style></head><body><header><h1>Retrieval Studio</h1><p>Do Now &amp; Exit Ticket · Quick retrieval practice · Computer Science · KS3, J277 &amp; H446</p></header><main><section class="controls"><div class="fields"><label>Activity<select id="mode"><option value="starter">Do Now</option><option value="exit">Exit Ticket</option></select></label><label>Year group<select id="year"><option>7</option><option>8</option><option>9</option><option value="GCSE">GCSE</option><option value="A Level">A Level</option></select></label><label>Current topic<select id="topic"></select></label><label>Retrieval from<select id="scope"><option value="earlier">Current + earlier topics</option><option value="current">Current topic only</option><option value="all">All topics in course</option></select></label><label>Questions<select id="count"><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label><label>Answer on<select id="answer-medium"><option value="book">Exercise books</option><option value="whiteboard">Whiteboards</option></select></label><label>Time (minutes)<select id="minutes"><option value="2" hidden disabled>2 minutes</option><option value="3">3 minutes</option><option value="5" selected>5 minutes</option><option value="7">7 minutes</option><option value="10">10 minutes</option></select></label></div><div id="exit-options" class="exit-options" hidden><label><input id="confidence" type="checkbox" checked> Include confidence check</label><label><input id="reflection" type="checkbox"> Include reflection question</label></div><div class="actions"><button id="generate">Generate starter</button><button id="full" class="secondary">Present full screen</button><button id="print" class="secondary">Print worksheet / save PDF</button><button id="print-key" class="secondary">Print answer key</button><button id="copy" class="secondary">Copy questions</button></div><p id="notice" class="notice" role="status"></p><p class="muted" id="stats"></p></section><section class="slide" id="slide"><div class="slidehead"><div><div class="muted" id="subtitle"></div><h2 id="activity-title">Do Now</h2></div><div class="timer" id="clock">05:00</div></div><p id="instructions">Work independently. Write your answers in your book.</p><p class="edit-hint">Teacher preview: swap any question without regenerating the rest of the starter.</p><div class="questions" id="questions"></div><section id="exit-prompts" aria-label="Exit ticket reflection" hidden></section><div class="present-actions"><button id="start">Start timer</button><button id="reset" class="secondary">Reset timer</button><button id="reveal" class="secondary">Reveal answers</button></div></section><section class="resources"><strong>Teacher reference and further practice</strong><p class="muted">Original practice questions, not official past-paper questions. Choose only topics already taught. Topic order is specification order at GCSE and A Level, not a prescribed teaching sequence.</p><a href="https://www.ocr.org.uk/qualifications/as-and-a-level/computer-science-h046-h446-from-2015/" target="_blank" rel="noopener">OCR H446</a><a href="https://www.ocr.org.uk/qualifications/gcse/computer-science-j277-from-2020/" target="_blank" rel="noopener">OCR J277</a><a href="https://www.physicsandmathstutor.com/computer-science-revision/a-level-ocr/" target="_blank" rel="noopener">Physics &amp; Maths Tutor</a><a href="https://compsciwizard.com/topics" target="_blank" rel="noopener">Comp Sci Wizard H446</a><a href="../">Teaching Tools</a></section><section id="print-sheet" class="print-sheet" aria-label="Printable retrieval worksheet"></section></main><script src="questions.js"></script><script>
+
+/* Two identical A5-landscape slips on one portrait A4 sheet. Shared compact
+   metrics also allow a fit check before opening the browser print dialog. */
+.print-sheet.two-up{font:10pt/1.2 Arial,sans-serif;color:#111;background:#fff}
+.two-up .paper-copy{display:flow-root}
+.two-up h1{font-size:14pt;margin:0 0 1mm}
+.two-up .paper-subtitle{font-size:9pt;color:#333;margin:0 0 2mm}
+.two-up .paper-details{display:flex;gap:5mm;margin:0 0 2mm;align-items:baseline}
+.two-up .paper-field{display:flex;gap:2mm;align-items:baseline;white-space:nowrap;flex:1}
+.two-up .paper-field:first-child{flex:2}
+.two-up .paper-blank{display:inline-block;border-bottom:1px solid #444;flex:1;min-width:12mm;height:4mm}
+.two-up .paper-instructions{font-size:9pt;margin:0 0 2mm;border-top:1px solid #999;padding-top:1mm}
+.two-up .paper-question{margin:0 0 1.5mm;break-inside:avoid}
+.two-up .paper-prompt{font-size:10pt;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.two-up .paper-number{font-weight:bold}
+.two-up .paper-line{height:5.5mm;border-bottom:1px solid #888}
+.two-up .paper-exit{margin-top:2mm;padding-top:1mm;border-top:1px solid #aaa;break-inside:avoid}
+.two-up .paper-exit h2{font-size:10pt;margin:0 0 1mm}
+.two-up .paper-exit p{margin:0 0 1mm}
+.two-up .paper-confidence{font-size:9pt}
+@media screen{
+  .print-sheet.paper-measure{display:block;position:absolute;left:0;top:-100000px;width:182mm;visibility:hidden;pointer-events:none}
+}
+@media print{
+  .two-up .paper-copy{height:133.5mm;break-inside:avoid;page-break-inside:avoid}
+  .two-up .paper-copy:first-child{border-bottom:1px dashed #777;padding-bottom:3mm}
+  .two-up .paper-copy+.paper-copy{padding-top:3mm}
+}
+</style></head><body><header><h1>Retrieval Studio</h1><p>Do Now &amp; Exit Ticket · Quick retrieval practice · Computer Science · KS3, J277 &amp; H446</p></header><main><section class="controls"><div class="fields"><label>Activity<select id="mode"><option value="starter">Do Now</option><option value="exit">Exit Ticket</option></select></label><label>Year group<select id="year"><option>7</option><option>8</option><option>9</option><option value="GCSE">GCSE</option><option value="A Level">A Level</option></select></label><label>Current topic<select id="topic"></select></label><label>Retrieval from<select id="scope"><option value="earlier">Current + earlier topics</option><option value="current">Current topic only</option><option value="all">All topics in course</option></select></label><label>Questions<select id="count"><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label><label>Answer on<select id="answer-medium"><option value="book">Exercise books</option><option value="whiteboard">Whiteboards</option></select></label><label>Time (minutes)<select id="minutes"><option value="2" hidden disabled>2 minutes</option><option value="3">3 minutes</option><option value="5" selected>5 minutes</option><option value="7">7 minutes</option><option value="10">10 minutes</option></select></label></div><div id="exit-options" class="exit-options" hidden><label><input id="confidence" type="checkbox" checked> Include confidence check</label><label><input id="reflection" type="checkbox"> Include reflection question</label></div><div class="actions"><button id="generate">Generate starter</button><button id="full" class="secondary">Present full screen</button><button id="print" class="secondary">Print 2 per A4</button><button id="print-full" class="secondary">Print full A4</button><button id="print-key" class="secondary">Print answer key</button><button id="copy" class="secondary">Copy questions</button></div><p id="notice" class="notice" role="status"></p><p class="muted" id="stats"></p></section><section class="slide" id="slide"><div class="slidehead"><div><div class="muted" id="subtitle"></div><h2 id="activity-title">Do Now</h2></div><div class="timer" id="clock">05:00</div></div><p id="instructions">Work independently. Write your answers in your book.</p><p class="edit-hint">Teacher preview: swap any question without regenerating the rest of the starter.</p><div class="questions" id="questions"></div><section id="exit-prompts" aria-label="Exit ticket reflection" hidden></section><div class="present-actions"><button id="start">Start timer</button><button id="reset" class="secondary">Reset timer</button><button id="reveal" class="secondary">Reveal answers</button></div></section><section class="resources"><strong>Teacher reference and further practice</strong><p class="muted">Original practice questions, not official past-paper questions. Choose only topics already taught. Topic order is specification order at GCSE and A Level, not a prescribed teaching sequence.</p><a href="https://www.ocr.org.uk/qualifications/as-and-a-level/computer-science-h046-h446-from-2015/" target="_blank" rel="noopener">OCR H446</a><a href="https://www.ocr.org.uk/qualifications/gcse/computer-science-j277-from-2020/" target="_blank" rel="noopener">OCR J277</a><a href="https://www.physicsandmathstutor.com/computer-science-revision/a-level-ocr/" target="_blank" rel="noopener">Physics &amp; Maths Tutor</a><a href="https://compsciwizard.com/topics" target="_blank" rel="noopener">Comp Sci Wizard H446</a><a href="../">Teaching Tools</a></section><section id="print-sheet" class="print-sheet" aria-label="Printable retrieval worksheet"></section></main><script src="questions.js"></script><script>
 const $=id=>document.getElementById(id),bank=window.QUESTION_BANK.slice();let selected=[],activePool=[],seen=new Set(),activeMode='starter',show=false,remaining=300,deadline=0,interval=null;
 const level=()=> $('year').value;
 // Generate numerical variants with exact answers. These are separate from authored questions.
@@ -41,9 +69,9 @@ function renderExitPrompts(){const exiting=activeMode==='exit';$('activity-title
 function changeMode(){const exiting=$('mode').value==='exit';const two=$('minutes').querySelector('[value="2"]');two.hidden=!exiting;two.disabled=!exiting;$('scope').value=exiting?'current':'earlier';$('count').value=exiting?'3':'4';$('minutes').value=exiting?'3':'5';$('exit-options').hidden=!exiting;$('generate').textContent=exiting?'Generate exit ticket':'Generate starter';generate()}
 function render(){$('questions').replaceChildren();selected.forEach((x,i)=>{const box=document.createElement('div');box.className='question'+(i===selected.length-1&&['Apply / explain','Challenge'].includes(x.kind)?' challenge':'');const num=document.createElement('div');num.className='num';num.textContent=i+1;const body=document.createElement('div'),tag=document.createElement('span');tag.className='tag';tag.textContent=x.topic+' · '+x.kind;const q=document.createElement('div');q.style.whiteSpace='pre-wrap';q.textContent=x.q;body.append(tag,q);if(show){const a=document.createElement('div');a.className='answer';a.textContent='Answer: '+x.a;body.append(a)}const swap=document.createElement('button');swap.type='button';swap.id='swap-'+i;swap.className='swap-question';swap.textContent='↻ Swap';swap.setAttribute('aria-label','Swap question '+(i+1));swap.title='Replace this question only';swap.disabled=!activePool.some(candidate=>!selected.some(s=>s.q.trim().toLowerCase()===candidate.q.trim().toLowerCase()&&s.level===candidate.level));swap.onclick=()=>swapQuestion(i);box.append(num,body,swap);$('questions').append(box)})}
 $('answer-medium').onchange=renderExitPrompts;$('mode').onchange=changeMode;$('confidence').onchange=renderExitPrompts;$('reflection').onchange=renderExitPrompts;$('minutes').onchange=reset;$('year').onchange=updateTopics;$('generate').onclick=generate;$('reset').onclick=reset;$('start').onclick=()=>{if(interval){clearInterval(interval);interval=null;$('start').textContent='Resume timer';return}if(!remaining)reset();deadline=Date.now()+remaining*1000;$('start').textContent='Pause timer';interval=setInterval(()=>{remaining=Math.max(0,Math.ceil((deadline-Date.now())/1000));drawClock();if(!remaining){clearInterval(interval);interval=null;$('start').textContent='Restart timer'}},200)};$('reveal').onclick=()=>{show=!show;$('reveal').textContent=show?'Hide answers':'Reveal answers';render()};$('full').onclick=async()=>{try{await $('slide').requestFullscreen()}catch(e){$('notice').textContent='Full screen unavailable. Use your browser’s full-screen mode.'}};// Generate paper from the exact current question set, including any swaps.
-let printKey=false;
+let printKey=false,printTwo=false;
 function buildPrintSheet(){
-  const sheet=$('print-sheet');sheet.replaceChildren();
+  const root=$('print-sheet');root.replaceChildren();root.classList.toggle('two-up',printTwo);const sheet=printTwo?document.createElement('div'):root;if(printTwo){sheet.className='paper-copy';root.append(sheet)}
   const add=(parent,tag,cls,value)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(value!==undefined)el.textContent=value;parent.append(el);return el};
   const lines=(parent,count)=>{for(let i=0;i<count;i++)add(parent,'div','paper-line')};
   add(sheet,'h1','',$('activity-title').textContent+(printKey?' · Teacher answer key':''));
@@ -51,7 +79,7 @@ function buildPrintSheet(){
   if(!printKey){
     const details=add(sheet,'div','paper-details');
     for(const label of ['Name:','Class:','Date:']){const field=add(details,'div','paper-field');add(field,'strong','',label);add(field,'span','paper-blank')}
-    add(sheet,'p','paper-instructions','Work independently. Write your answers in the spaces provided. Show your working where appropriate.');
+    add(sheet,'p','paper-instructions',printTwo?'Answer independently in the spaces provided.':'Work independently. Write your answers in the spaces provided. Show your working where appropriate.');
   }
   selected.forEach((x,i)=>{
     const item=add(sheet,'section','paper-question');
@@ -61,7 +89,7 @@ function buildPrintSheet(){
     if(printKey){add(item,'p','paper-answer','Answer: '+x.a);return}
     // Short recall or calculation responses need less space than explanations or code.
     const extended=/\b(explain|justify|compare|describe|discuss|evaluate|outline|give two|give three|state two|write (?:a |an |the )?(?:program|algorithm|code|pseudocode|query))\b/i.test(x.q);
-    const count=x.kind==='Challenge'||extended?4:x.kind==='Recall'?2:3;
+    const count=printTwo?(x.kind==='Challenge'||extended?2:x.kind==='Recall'?1:2):(x.kind==='Challenge'||extended?4:x.kind==='Recall'?2:3);
     lines(item,count);
   });
   if(!printKey){
@@ -70,15 +98,33 @@ function buildPrintSheet(){
       const title=box.querySelector('strong').textContent;
       add(section,'h2','',title);
       if(title==='Confidence check'){
-        add(section,'p','','Circle one:');
-        for(const option of ['I could explain this to someone else','I understand but need more practice','I need further support'])add(section,'p','','○  '+option);
-      }else{add(section,'p','',box.querySelector('p').textContent);lines(section,3)}
+        if(printTwo){add(section,'p','paper-confidence','Circle one:  Confident to explain  /  Need more practice  /  Need support')}else{add(section,'p','','Circle one:');
+        for(const option of ['I could explain this to someone else','I understand but need more practice','I need further support'])add(section,'p','','○  '+option)}
+      }else{add(section,'p','',box.querySelector('p').textContent);lines(section,printTwo?2:3)}
     }
   }
+  if(printTwo)root.append(sheet.cloneNode(true));
 }
-function printPaper(key){printKey=key;buildPrintSheet();window.print()}
+function printPaper(key,two=false){
+  printKey=key;printTwo=two;buildPrintSheet();
+  if(two){
+    const root=$('print-sheet');
+    root.classList.add('paper-measure');
+    // 133.5 mm per slip, allowing room for the central cut line and padding.
+    const copy=root.firstElementChild;
+    const fits=copy.getBoundingClientRect().height<=129*96/25.4;
+    root.classList.remove('paper-measure');
+    if(!fits){
+      printTwo=false;buildPrintSheet();
+      $('notice').textContent='This question set is too long for two copies on one A4 sheet. Choose Print full A4, or generate fewer questions.';
+      return;
+    }
+  }
+  window.print();
+}
 window.addEventListener('beforeprint',buildPrintSheet);
-window.addEventListener('afterprint',()=>{printKey=false;buildPrintSheet()});
-$('print').onclick=()=>printPaper(false);
+window.addEventListener('afterprint',()=>{printKey=false;printTwo=false;buildPrintSheet()});
+$('print').onclick=()=>printPaper(false,true);
+$('print-full').onclick=()=>printPaper(false);
 $('print-key').onclick=()=>printPaper(true);$('copy').onclick=async()=>{try{const prompts=[...$('exit-prompts').querySelectorAll('.exit-prompt')].map(p=>[p.querySelector('strong').textContent,p.querySelector('p').textContent].join('\n'));await navigator.clipboard.writeText([$('activity-title').textContent+' · '+$('subtitle').textContent,...selected.map((x,i)=>(i+1)+'. '+x.q+(show?'\nAnswer: '+x.a:'')),...prompts].join('\n\n'));$('notice').textContent='Copied.'}catch(e){$('notice').textContent='Clipboard unavailable. Use print instead.'}};updateTopics();
 </script></body></html>
