@@ -4261,5 +4261,1125 @@ window.QUESTION_BANK=[
     "q": "Why might a faster drive not help a CPU-bound simulation?",
     "a": "Most time is spent computing rather than accessing storage.",
     "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What allocates processor time?",
+    "a": "Scheduler.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a process control block?",
+    "a": "Record of process state and management information.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a page table?",
+    "a": "Mapping of virtual pages to physical frames.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a page fault?",
+    "a": "Access to a page not currently mapped in physical memory.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a buffer?",
+    "a": "Temporary storage during data transfer.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is spooling?",
+    "a": "Queuing jobs for a shared peripheral.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a distributed OS?",
+    "a": "Coordinates resources across networked computers.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a multi-user OS?",
+    "a": "Supports multiple users accessing resources.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a batch OS?",
+    "a": "Processes queued jobs with little user interaction.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is multitasking?",
+    "a": "Multiple tasks making progress.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is preemption?",
+    "a": "Suspending a running process to schedule another.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is interrupt priority?",
+    "a": "Ranking determining service order.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why manage peripheral access?",
+    "a": "Coordinate competing requests and provide consistent interfaces.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why buffer output to a slow device?",
+    "a": "Producer can continue while data awaits transfer.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why can FCFS delay short jobs?",
+    "a": "They may wait behind long jobs.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why can shortest remaining time starve jobs?",
+    "a": "New shorter jobs may repeatedly preempt them.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why must real-time systems meet deadlines?",
+    "a": "Late results may be useless or unsafe.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why use virtual memory?",
+    "a": "Larger virtual address spaces and process isolation.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why is disk paging slow?",
+    "a": "Secondary storage has greater access latency.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why use an interrupt vector?",
+    "a": "Identifies appropriate interrupt handler.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why save registers on interrupt?",
+    "a": "Resume interrupted program correctly.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why are drivers often OS-specific?",
+    "a": "They implement particular OS interfaces.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "FCFS durations A=6,B=2,C=3 in arrival order. When does B finish?",
+    "a": "8 time units.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "RR quantum 2; A needs 3,B needs 2, both ready. Give schedule.",
+    "a": "A2,B2,A1.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "16 KiB virtual space with 4 KiB pages. How many pages?",
+    "a": "4.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "A page has offset 120. What is the offset after address translation?",
+    "a": "120.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "A motor must stop within a deadline. Choose OS type.",
+    "a": "Real-time.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "A print job waits behind another. Name technique.",
+    "a": "Spooling.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "A high-priority interrupt arrives during a low-priority handler. What may happen?",
+    "a": "It may preempt the handler if nesting is enabled.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Trade-off of a tiny round-robin quantum?",
+    "a": "Responsive but frequent context switches waste time.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "A computer spends most of its time paging. Suggest two remedies.",
+    "a": "Increase RAM or reduce active processes.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why is real-time not synonymous with fastest?",
+    "a": "Predictable bounded response matters more than average speed.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is off-the-shelf software?",
+    "a": "Existing software supplied to many customers.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is bespoke software?",
+    "a": "Software developed for specific requirements.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is open-source software?",
+    "a": "Source available under a licence allowing modification and redistribution.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is closed-source software?",
+    "a": "Source not generally available for modification.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is a compiler?",
+    "a": "Translator producing target code from source.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is an assembler?",
+    "a": "Translates assembly into machine/object code.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is a token?",
+    "a": "Lexical unit such as an identifier or operator.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is a parse tree?",
+    "a": "Tree representing grammatical structure.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is code generation?",
+    "a": "Producing target instructions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is optimisation?",
+    "a": "Improving resource use while preserving required behaviour.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is a runtime library?",
+    "a": "Reusable routines supporting execution.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Expand IDE.",
+    "a": "Integrated development environment.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why can lexical analysis ignore some whitespace?",
+    "a": "It separates tokens without affecting meaning in many languages.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why does a parser need grammar?",
+    "a": "To identify valid token structures.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why include line numbers in error messages?",
+    "a": "Helps locate faults.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why can constants be folded?",
+    "a": "Their values are known before execution.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why can interpreted execution help development?",
+    "a": "Often enables immediate testing without separate manual compilation.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why separately compile modules?",
+    "a": "Only changed modules may need rebuilding.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why use dynamic linking?",
+    "a": "Shared libraries can be reused and updated independently.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why use static linking?",
+    "a": "Required library code is included in executable.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why is source access valuable?",
+    "a": "Allows inspection and permitted independent maintenance.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why inspect licences before modifying code?",
+    "a": "Permissions and redistribution conditions vary.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Tokenise x = 3 + 4.",
+    "a": "x, =, 3, +, 4.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Constant-fold 6*7.",
+    "a": "42.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Which translator handles mnemonics?",
+    "a": "Assembler.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Unmatched parentheses: which error category?",
+    "a": "Syntax.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "A firm needs standard payroll urgently. Choose acquisition approach.",
+    "a": "Off-the-shelf if suitable.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Two object modules reference an external routine. What resolves references?",
+    "a": "Linker.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Which IDE features inspect a variable after each iteration?",
+    "a": "Step execution and watch window.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why can compiled code still crash?",
+    "a": "Compilation cannot guarantee valid inputs, resources or correct logic.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why can portable source require platform changes?",
+    "a": "OS-specific libraries and APIs may differ.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why might free open-source software have high total cost?",
+    "a": "Training, integration, migration and maintenance.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is the waterfall lifecycle?",
+    "a": "Sequential development through defined phases.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is an agile iteration?",
+    "a": "Short cycle producing or refining functionality.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is evolutionary prototyping?",
+    "a": "Refining an initial solution into the final system.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is black-box testing?",
+    "a": "Testing behaviour without relying on internal code.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is white-box testing?",
+    "a": "Testing informed by internal implementation.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is alpha testing?",
+    "a": "Early internal testing before wider release.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is beta testing?",
+    "a": "Trial by representative users before general release.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is regression testing?",
+    "a": "Rechecking existing functionality after changes.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is integration testing?",
+    "a": "Testing interactions between combined components.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is unit testing?",
+    "a": "Testing individual components in isolation.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is a stakeholder?",
+    "a": "Person or group affected by a system.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is maintenance?",
+    "a": "Correcting, adapting or improving deployed software.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why consult multiple stakeholders?",
+    "a": "Different groups may have different needs.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why use measurable success criteria?",
+    "a": "Enable objective evaluation.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why may a prototype not be production-ready?",
+    "a": "Security, robustness and maintainability may be missing.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why does iteration reduce requirement risk?",
+    "a": "Early feedback exposes misunderstandings.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why document deployed software?",
+    "a": "Supports maintenance and training.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why test boundary values?",
+    "a": "Comparison errors often occur at limits.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why use erroneous test data?",
+    "a": "Checks invalid inputs are handled.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why use normal test data?",
+    "a": "Checks typical valid behaviour.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why test both branches?",
+    "a": "Each may contain different defects.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why specify expected outcomes first?",
+    "a": "Avoid accepting incorrect results simply because they occurred.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Valid scores 0–100. Give four boundary tests.",
+    "a": "-1,0,100,101.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Login crashes on empty password. Which category of test found it?",
+    "a": "Erroneous input.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Client approves frequent increments. Choose methodology.",
+    "a": "Agile.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "A routine works alone but fails with a form. Which test level?",
+    "a": "Integration.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Give a measurable export requirement.",
+    "a": "Export selected records as valid CSV within five seconds.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "VAT calculation changes. What test checks other prices?",
+    "a": "Regression.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Twenty actual users trial an app pre-release. Name stage.",
+    "a": "Beta.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why might fixed-contract agile projects use staged sign-off?",
+    "a": "Controls scope and provides accountability while allowing iteration.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Prototype has excellent UI but insecure passwords. Is it ready?",
+    "a": "No; security and robustness must also be implemented and tested.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why does full branch coverage not prove correctness?",
+    "a": "Does not cover all inputs, path sequences or incorrect requirements.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is imperative programming?",
+    "a": "Specifying operations and control flow that change state.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is procedural programming?",
+    "a": "Organising code into procedures and functions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is a high-level language?",
+    "a": "Language abstracting away machine details.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is a low-level language?",
+    "a": "Language closely related to machine architecture.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is a mnemonic?",
+    "a": "Symbolic instruction name.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is immediate addressing?",
+    "a": "Operand contains actual value.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is direct addressing?",
+    "a": "Operand specifies memory address of data.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is indirect addressing?",
+    "a": "Specified location holds or identifies effective address.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is indexed addressing?",
+    "a": "Effective address is calculated using an address and index.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is an attribute?",
+    "a": "Data associated with an object or class.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is an abstract class?",
+    "a": "Class intended as a base rather than direct instantiation.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What does LMC HLT do?",
+    "a": "Stops execution.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why use assembly labels?",
+    "a": "Meaningful names replace numeric addresses.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why use immediate addressing for constants?",
+    "a": "Value is embedded directly in instruction.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why is indexed addressing useful for arrays?",
+    "a": "Changing index selects successive elements.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why use indirect addressing for pointers?",
+    "a": "Effective address can be stored and changed as data.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why use OOP for many simulated entities?",
+    "a": "Each instance has its own state and shared methods.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why make attributes private?",
+    "a": "Control access and enforce valid changes.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why override inherited methods?",
+    "a": "Provide specialised subclass behaviour.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why can polymorphism simplify client code?",
+    "a": "Common interface avoids explicit type selection.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why translate high-level languages?",
+    "a": "CPU executes machine instructions.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why is SQL declarative?",
+    "a": "States required results; engine chooses retrieval plan.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "LMC X contains 12. LDA X then ADD X. ACC?",
+    "a": "24.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "ACC is 0; BRZ END. What happens?",
+    "a": "Branch to END.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "ACC is 4; OUT. Result?",
+    "a": "4.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Direct operand 20 contains 60. Value loaded?",
+    "a": "60.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Indirect operand 20 contains 60; address 60 contains 9. Value loaded?",
+    "a": "9.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Base 100 and byte index 6. Effective address?",
+    "a": "106.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Vehicle has Car and Bus subclasses. Name superclass.",
+    "a": "Vehicle.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why can public attributes undermine encapsulation?",
+    "a": "External code can bypass validation and depend on internal representation.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "A subclass breaks its parent contract. Why is inheritance questionable?",
+    "a": "Client code expecting parent behaviour may fail.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Compare immediate and direct addressing for mutable data.",
+    "a": "Direct reads changing memory; immediate embeds a fixed value.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is data redundancy?",
+    "a": "Repeated or predictable information.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Define original-to-compressed ratio.",
+    "a": "Original size divided by compressed size.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is dictionary compression?",
+    "a": "Replacing repeated sequences with dictionary references.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is a frequency-based code?",
+    "a": "Representations assigned using symbol frequencies.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is a prefix-free code?",
+    "a": "No complete codeword is the prefix of another.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is Huffman coding?",
+    "a": "Variable-length prefix coding based on symbol frequency.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is a private key?",
+    "a": "Secret key belonging to an asymmetric key pair.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is a public key?",
+    "a": "Shareable key of an asymmetric pair.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is a digital signature?",
+    "a": "Cryptographic value verifying origin and integrity.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is a hash digest?",
+    "a": "Output of a hash function.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is a hash collision?",
+    "a": "Distinct inputs producing same hash.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is a password salt?",
+    "a": "Random value combined with a password before hashing.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why give frequent symbols short codes?",
+    "a": "Reduces weighted average bit count.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why use prefix-free variable-length codes?",
+    "a": "Enables unambiguous decoding without separators.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why avoid JPEG for exact scientific measurements?",
+    "a": "Lossy processing may alter pixels.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why may lossy audio be acceptable?",
+    "a": "Removed information may be less perceptible.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why distribute symmetric keys securely?",
+    "a": "Anyone obtaining the key may decrypt messages.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why publish a recipient's public key?",
+    "a": "Others can encrypt without possessing private key.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "How does signing differ from confidentiality encryption?",
+    "a": "Signing verifies origin and integrity, not necessarily secrecy.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why use deliberately costly password hashing?",
+    "a": "Slows offline guessing.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why are hash collisions unavoidable in principle?",
+    "a": "More possible inputs than finite outputs.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why compare a downloaded file's checksum?",
+    "a": "Detect accidental corruption.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Decode count-character 3X2Y4Z.",
+    "a": "XXXYYZZZZ.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Encode BBBAAC using count-character RLE.",
+    "a": "3B2A1C.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "24 MB becomes 6 MB. Original:compressed ratio?",
+    "a": "4:1.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Codes A=0,B=10,C=11. Decode 010110.",
+    "a": "ABCA.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "40 occurrences use 2 bits each. Total bits?",
+    "a": "80.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Which key normally creates Alice's digital signature?",
+    "a": "Alice's private key.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Which key verifies Alice's signature?",
+    "a": "Alice's public key.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why can RLE enlarge mostly unique data?",
+    "a": "Count overhead outweighs savings.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "File and hash are on the same compromised server. Why is authenticity not established?",
+    "a": "Attacker can replace both; use trusted signature or independent channel.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why do matching hashes not mathematically prove matching inputs?",
+    "a": "Collisions are possible.",
+    "kind": "Challenge"
   }
 ];
