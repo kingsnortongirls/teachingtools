@@ -1069,5 +1069,2525 @@ window.QUESTION_BANK=[
     "q": "What is the typical worst-case time complexity of merge sort?",
     "a": "O(n log n).",
     "kind": "Apply / explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What does the accumulator hold?",
+    "a": "Intermediate arithmetic or logic results.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What does the CIR store?",
+    "a": "The instruction currently being decoded or executed.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Which bus carries memory addresses?",
+    "a": "Address bus.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Which bus carries read and write signals?",
+    "a": "Control bus.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Which CPU component interprets instructions?",
+    "a": "Control unit.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What is clock speed measured in?",
+    "a": "Hertz.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Why is the data bus usually bidirectional?",
+    "a": "Data travels both to and from memory and peripherals.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Why is cache smaller than RAM?",
+    "a": "Fast cache memory is expensive per unit of capacity and occupies processor space.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "How does a wider address bus affect capacity?",
+    "a": "More distinct memory addresses can be represented.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Why can a branch reduce pipeline efficiency?",
+    "a": "Instructions fetched on the wrong path may need to be discarded.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "A CPU has a 16-bit address bus and byte-addressable memory. Calculate maximum addressable bytes.",
+    "a": "65536 bytes.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "A 32-bit data bus transfers how many bytes in one full-width transfer?",
+    "a": "4 bytes.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "During fetch, the PC contains 120. Which register receives 120 to initiate the read?",
+    "a": "MAR.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Why might a 3 GHz processor outperform a 4 GHz processor?",
+    "a": "Higher instructions per cycle, better cache, architecture or parallelism can outweigh clock speed.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Explain why four cores do not guarantee four times the performance.",
+    "a": "Serial work, dependencies and coordination overhead limit speed-up.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Expand CISC.",
+    "a": "Complex instruction set computer.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Expand MIMD.",
+    "a": "Multiple instruction, multiple data.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is a processor core?",
+    "a": "An execution unit capable of processing its own instruction stream.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is parallel processing?",
+    "a": "Executing multiple operations simultaneously.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is a coprocessor?",
+    "a": "A processor that assists another processor with specialised tasks.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is an instruction set?",
+    "a": "The operations and encodings supported by a processor.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why do simple RISC instructions suit pipelining?",
+    "a": "Regular instruction formats and simpler execution stages make overlapping instructions easier.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why can CISC programs have fewer instructions?",
+    "a": "A complex instruction may perform work requiring several simpler instructions.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why is a GPU less suitable for some sequential tasks?",
+    "a": "Limited parallelism and dependencies prevent effective use of its many execution units.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why might instructions differ between processor architectures?",
+    "a": "They support different instruction sets and encodings.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "A program applies the same filter to millions of pixels. Which processor is especially suitable?",
+    "a": "GPU because many pixels can be processed in parallel.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Four independent tasks each take two seconds. Ideal time using four cores?",
+    "a": "Two seconds, ignoring overhead.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "A processor executes different instructions on different datasets at once. Name this model.",
+    "a": "MIMD.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why is comparing RISC and CISC purely by instruction count misleading?",
+    "a": "Instruction duration, memory access, compiler optimisation and microarchitecture matter.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "A workload is 50% serial. Explain why infinitely many cores cannot make it instantaneous.",
+    "a": "The serial half still takes its original time; maximum theoretical speed-up is two.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is optical storage?",
+    "a": "Storage read or written using light, typically a laser.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is flash memory?",
+    "a": "Non-volatile electronically erasable semiconductor memory.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is sequential access?",
+    "a": "Accessing data in order rather than directly jumping to an item.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is direct access?",
+    "a": "Accessing a chosen location without reading all earlier locations.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is an embedded system?",
+    "a": "A computer built into a larger device for a dedicated purpose.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Name a device for capturing analogue sound.",
+    "a": "Microphone.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why is magnetic tape suitable for archives?",
+    "a": "Low cost per capacity and useful for large sequential backups.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why is tape unsuitable for interactive file retrieval?",
+    "a": "Locating arbitrary files requires moving through tape.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why does an SSD have lower seek latency than an HDD?",
+    "a": "No mechanical head needs to move to a track.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why use a sensor rather than manual input for temperature logging?",
+    "a": "Automatic regular measurements without human intervention.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Choose an output device for a hearing-impaired user receiving an alarm.",
+    "a": "Flashing light or vibration device.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Choose storage for a rugged portable camera.",
+    "a": "Flash storage.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "A 2 TB drive holds files of 500 GB each. How many fit, using decimal units?",
+    "a": "4.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "A company needs cheap long-term backups and rapid restoration of recent files. Propose a two-tier solution.",
+    "a": "Tape for archival backups; disk or SSD for frequently restored recent files.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why might a high-capacity HDD still be preferable to SSD for a media server?",
+    "a": "Lower cost per GB and sufficient sequential throughput if latency is not critical.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a kernel?",
+    "a": "Core OS component managing system resources.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a device driver?",
+    "a": "Software enabling communication with a hardware device.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a process?",
+    "a": "A program in execution with its associated state and resources.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a time slice?",
+    "a": "An allocated period of processor execution.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is segmentation?",
+    "a": "Dividing logical memory into variable-sized logical segments.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "What is a real-time operating system?",
+    "a": "An OS designed to meet defined timing constraints.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why save CPU registers during a context switch?",
+    "a": "The interrupted process can resume with its previous execution state.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why can excessive paging cause poor performance?",
+    "a": "Frequent transfers between RAM and secondary storage consume time.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why use priority scheduling?",
+    "a": "Urgent tasks can receive CPU time ahead of less important tasks.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Why is memory protection necessary?",
+    "a": "Prevents processes accessing or corrupting memory they are not authorised to use.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Jobs A, B, C arrive together with durations 8, 2, 4. Give shortest-job-first order.",
+    "a": "B, C, A.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "A, B and C arrive together. A has highest priority. Which runs first under priority scheduling?",
+    "a": "A.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "A printer signals completion to the CPU. What mechanism avoids constant polling?",
+    "a": "An interrupt.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Explain how ageing can prevent starvation in a priority scheduler.",
+    "a": "Gradually raise the priority of waiting processes so they eventually run.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.1 Systems software",
+    "q": "Compare paging and segmentation in terms of fragmentation.",
+    "a": "Paging may cause internal fragmentation; variable-sized segments can cause external fragmentation.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is source code?",
+    "a": "Program text written in a programming language.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is object code?",
+    "a": "Translated machine-level code, often before linking.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is syntax analysis?",
+    "a": "Checking token sequences against grammatical rules.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is semantic analysis?",
+    "a": "Checking meaning-related constraints such as type compatibility.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is a loader?",
+    "a": "Software that places a program into memory for execution.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "What is an interpreter?",
+    "a": "Software that executes a program by interpreting its instructions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why can compiled code run faster than interpreted source?",
+    "a": "Translation and some optimisation occur before execution rather than repeatedly at runtime.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why are symbol tables useful to translators?",
+    "a": "They record identifiers and associated information such as types and addresses.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why might bespoke software cost more initially?",
+    "a": "Development and testing are paid for by a narrower customer base.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Why use an IDE breakpoint?",
+    "a": "Pause execution at a chosen point to inspect state.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "A translator detects a missing closing bracket. Which stage commonly identifies it?",
+    "a": "Syntax analysis.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "A program assigns a string to an integer-only variable. Which analysis may detect it?",
+    "a": "Semantic analysis.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "An executable needs a separately compiled module. Which tool combines them?",
+    "a": "Linker.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "Explain why portable source code does not necessarily imply portable executables.",
+    "a": "Executables target a particular instruction set and runtime or OS interfaces.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.2 Applications generation",
+    "q": "A school needs a unique workflow but limited maintenance budget. Compare bespoke and off-the-shelf options.",
+    "a": "Bespoke fits requirements but costs more to develop and maintain; packaged software may be cheaper but less suitable.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is the spiral model?",
+    "a": "Iterative development organised around risk analysis.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is rapid application development?",
+    "a": "Development emphasising rapid iterative prototyping and user feedback.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is a functional requirement?",
+    "a": "A behaviour or service a system must provide.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is a non-functional requirement?",
+    "a": "A quality or constraint such as response time.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is acceptance testing?",
+    "a": "Testing against user or customer acceptance criteria.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "What is a test plan?",
+    "a": "A documented set of tests, inputs and expected outcomes.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why is waterfall less flexible when requirements change late?",
+    "a": "Earlier stages may need revisiting, increasing rework and cost.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why involve users in agile development?",
+    "a": "Feedback helps identify errors and refine requirements throughout delivery.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why identify risks before each spiral cycle?",
+    "a": "Mitigation can be planned before committing additional resources.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why use version control during development?",
+    "a": "Tracks changes, supports collaboration and enables recovery.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "An app's requirements change weekly. Suggest a suitable development methodology.",
+    "a": "Agile, due to frequent iteration and feedback.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "A prototype is built solely to clarify a confusing interface and then discarded. Name the approach.",
+    "a": "Throwaway prototyping.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "A system must return a search result within two seconds. Classify this requirement.",
+    "a": "Non-functional performance requirement.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "A safety-critical project has changing requirements. Explain why risk-driven iterative development may help.",
+    "a": "Risk analysis and repeated validation identify hazards while allowing controlled refinement.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.3 Software development",
+    "q": "Why is passing every planned test insufficient proof of correctness?",
+    "a": "Tests cover selected cases; untested states and incorrect expectations may remain.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is assembly language?",
+    "a": "A low-level language using mnemonics for machine instructions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is a declarative language?",
+    "a": "A language expressing desired results or constraints rather than explicit execution steps.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is an object?",
+    "a": "An instance of a class.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is a constructor?",
+    "a": "A method or routine used to initialise a new object.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What is a method?",
+    "a": "A subprogram associated with a class or object.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "What does LMC BRZ do?",
+    "a": "Branches to a specified mailbox if the accumulator is zero.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why are assembly programs architecture-dependent?",
+    "a": "Mnemonics and operations correspond to a particular instruction set.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why use encapsulation?",
+    "a": "Controls access to internal state and reduces coupling.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why can inheritance reduce duplication?",
+    "a": "Shared behaviour can be implemented in a superclass.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why might SQL be considered declarative?",
+    "a": "It specifies desired data rather than the exact retrieval algorithm.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "An LMC accumulator contains 7. SUB reads a mailbox containing 3. What remains?",
+    "a": "4.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "An Animal superclass has a speak method implemented differently by Dog and Cat. Name the principle.",
+    "a": "Polymorphism.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Which LMC instruction reads input into the accumulator?",
+    "a": "INP.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Explain why composition can sometimes be preferable to inheritance.",
+    "a": "Objects can delegate behaviour without imposing an inappropriate is-a relationship or tight superclass coupling.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.2.4 Programming languages",
+    "q": "Why may a high-level language be preferable even when assembly permits tighter hardware control?",
+    "a": "Portability, readability, development speed and maintainability often outweigh low-level control.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is lossless compression?",
+    "a": "Compression allowing exact reconstruction of the original data.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is lossy compression?",
+    "a": "Compression that irreversibly removes some information.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is plaintext?",
+    "a": "Original readable data before encryption.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is ciphertext?",
+    "a": "Encrypted data.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is a symmetric key?",
+    "a": "A shared secret key used for encryption and decryption.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "What is a cryptographic hash?",
+    "a": "A fixed-length digest generated from input data by a hash function designed for security properties.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why is lossless compression essential for executable programs?",
+    "a": "Changing any instruction or data may alter behaviour or make the program invalid.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why does run-length encoding perform poorly on alternating symbols?",
+    "a": "Short runs may require more encoding overhead than the original data.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why salt password hashes?",
+    "a": "Unique salts reduce effectiveness of precomputed hash attacks and conceal matching passwords.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why combine public-key and symmetric encryption in secure communications?",
+    "a": "Public-key methods can establish a key; symmetric encryption handles bulk data efficiently.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Encode AAAABBCCC using count followed by character.",
+    "a": "4A2B3C.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "A 12 MB file becomes 3 MB. Calculate percentage reduction.",
+    "a": "75%.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "A sender needs to encrypt a message for Bob using public-key encryption. Which key is used?",
+    "a": "Bob's public key.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Why is a simple checksum not equivalent to a secure cryptographic hash?",
+    "a": "Checksums detect accidental changes but are not designed to resist deliberate collisions or preimage attacks.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.1 Compression, encryption and hashing",
+    "q": "Explain why encrypted data usually compresses poorly.",
+    "a": "Secure ciphertext resembles random data and offers little exploitable redundancy.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is a primary key?",
+    "a": "An attribute or combination uniquely identifying a record.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is a composite key?",
+    "a": "A key consisting of multiple attributes.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is referential integrity?",
+    "a": "Foreign-key values must refer to valid referenced records, unless a permitted null.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is first normal form?",
+    "a": "Atomic attribute values and no repeating groups.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is second normal form?",
+    "a": "1NF with no partial dependency of non-key attributes on a candidate key.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is a transaction?",
+    "a": "A logical unit of database operations.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why does normalisation reduce update anomalies?",
+    "a": "Repeated facts are stored in fewer places, reducing inconsistent changes.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why use a junction table?",
+    "a": "Represents many-to-many relationships through linked records.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why use a database index?",
+    "a": "Speeds retrieval of relevant records at the cost of storage and update work.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why must a transaction be atomic?",
+    "a": "All operations succeed together or their effects are rolled back.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Student(id,name) and Enrolment(student_id,course_id). Identify a foreign key.",
+    "a": "Enrolment.student_id.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Write SQL to retrieve all rows from Books with price greater than 10.",
+    "a": "SELECT * FROM Books WHERE price > 10;",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Which SQL clause sorts results by surname?",
+    "a": "ORDER BY surname.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "An order table repeats a customer's address for every purchase. Explain a suitable redesign.",
+    "a": "Separate Customer and Order tables; reference customer ID from each order to reduce duplication.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Explain how locking or isolation can prevent lost updates during concurrent transactions.",
+    "a": "Conflicting writes are controlled so one transaction cannot silently overwrite another's changes based on stale data.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a MAC address?",
+    "a": "A link-layer network interface identifier.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a router?",
+    "a": "A device forwarding packets between networks.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a socket in network communication?",
+    "a": "An endpoint associated with an address and port.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is bandwidth?",
+    "a": "Maximum data transfer capacity per unit time.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is latency?",
+    "a": "Time delay in communication.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a protocol stack?",
+    "a": "Layers of protocols providing related communication services.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why split communications into packets?",
+    "a": "Allows shared network links and flexible routing.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why does TCP use acknowledgements?",
+    "a": "To support detection and retransmission of missing data.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why is UDP suitable for some live media?",
+    "a": "Lower overhead and no mandatory retransmission delays.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why use layers in network architecture?",
+    "a": "Separates responsibilities and allows components to interoperate through defined interfaces.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Transfer 80 megabits over a 20 Mbps connection. Ideal duration?",
+    "a": "4 seconds.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "A client resolves example.org to an IP address. Which service is involved?",
+    "a": "DNS.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "A frame is intended for a device on the same Ethernet LAN. Which address identifies the destination interface?",
+    "a": "MAC address.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Explain why doubling bandwidth might not noticeably speed a short request.",
+    "a": "Latency, processing delay and protocol handshakes may dominate transfer time.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Compare circuit switching with packet switching for intermittent traffic.",
+    "a": "Dedicated circuits reserve capacity even when idle; packets share links efficiently but can experience variable delays.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is HTML used for?",
+    "a": "Structuring web content.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is JavaScript used for in a browser?",
+    "a": "Programming behaviour and interaction.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is a search engine crawler?",
+    "a": "Software that discovers and retrieves web pages.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is a search index?",
+    "a": "A searchable representation of discovered content.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is a URL?",
+    "a": "An address identifying a resource and how to access it.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is server-side processing?",
+    "a": "Processing performed on a server.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why separate CSS from HTML?",
+    "a": "Presentation can be reused and maintained separately from structure.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why use semantic HTML elements?",
+    "a": "They convey structure and meaning to browsers and assistive technology.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why might a search engine rank relevant pages differently?",
+    "a": "Relevance signals, link structure and other ranking factors vary.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why is HTTPS useful?",
+    "a": "TLS protects confidentiality and integrity in transit and authenticates the server using certificates.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Write HTML for a level-one heading containing Computing.",
+    "a": "<h1>Computing</h1>.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Which CSS property sets text colour?",
+    "a": "color.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "A web form checks password length before sending data. Where is this check performed?",
+    "a": "Client-side, if executed by the browser.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Explain why client-side validation alone is insufficient for database integrity.",
+    "a": "Requests can be modified or submitted directly; server validation must enforce rules independently.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why can search results be fast despite billions of pages?",
+    "a": "Prebuilt indexes avoid scanning every page for each query.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is a character set?",
+    "a": "A defined repertoire of characters and associated representations.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is a mantissa in floating-point representation?",
+    "a": "The significand containing the significant digits.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is an exponent?",
+    "a": "A value determining the scale of the significand.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is fixed-point representation?",
+    "a": "A representation with an implied radix point at a fixed position.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is underflow?",
+    "a": "A non-zero magnitude too small to represent in the available format, potentially rounded to zero.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is a Boolean data type?",
+    "a": "A type representing true or false.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why does increasing exponent bits extend range?",
+    "a": "More scale values can be represented.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why does increasing mantissa bits improve precision?",
+    "a": "More significant binary digits are retained.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why is decimal 0.1 often inexact in binary floating point?",
+    "a": "It has a recurring binary fractional expansion.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why is two's complement addition convenient?",
+    "a": "The same binary addition circuitry handles signed positive and negative values.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Convert 11110110 from 8-bit two's complement to denary.",
+    "a": "-10.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Represent -5 in 8-bit two's complement.",
+    "a": "11111011.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Convert binary 101.01 to denary.",
+    "a": "5.25.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "A format uses a two's complement mantissa 0.1100 and exponent 0011. Evaluate its value.",
+    "a": "0.75 × 2^3 = 6.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why can adding a very small value to a very large floating-point value leave the stored result unchanged?",
+    "a": "Alignment and limited mantissa precision can cause the small contribution to round away.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is FIFO?",
+    "a": "First in, first out.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a stack pointer?",
+    "a": "A reference or index identifying the top of a stack under its implementation convention.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a linked list node?",
+    "a": "A data item with one or more links to other nodes.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a binary search tree?",
+    "a": "A binary tree ordered so smaller keys lie on one side and larger keys on the other.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a graph edge?",
+    "a": "A connection between vertices.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a circular queue?",
+    "a": "A queue whose array indices wrap around.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why can a linked list grow without shifting existing elements?",
+    "a": "Nodes can be linked by updating references.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why is random indexing inefficient in a singly linked list?",
+    "a": "Nodes must be traversed sequentially.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why does a hash table need collision handling?",
+    "a": "Distinct keys can map to the same index.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why can an unbalanced search tree degrade to linear search?",
+    "a": "Its height can approach the number of nodes.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Push A, B, C onto a stack, then pop twice. What remains?",
+    "a": "A.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Enqueue 4, 8, 9 and dequeue once. What is at the front?",
+    "a": "8.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Insert 5, 2, 8 into an empty binary search tree. Which is the root?",
+    "a": "5.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Compare adjacency matrix and adjacency list space for a sparse graph.",
+    "a": "Matrix requires O(V²); list uses O(V+E), usually smaller for sparse graphs.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why might linear probing become inefficient as a hash table fills?",
+    "a": "Clusters form and more occupied slots must be checked.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What does XOR output when inputs differ?",
+    "a": "True.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is NAND?",
+    "a": "Negated AND.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is NOR?",
+    "a": "Negated OR.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is a Karnaugh map?",
+    "a": "A graphical method for simplifying Boolean expressions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is a full adder?",
+    "a": "A circuit adding two bits and a carry-in.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is a truth table?",
+    "a": "A table of outputs for all combinations of inputs.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why is NAND called a universal gate?",
+    "a": "Any Boolean function can be constructed using NAND gates alone.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why group adjacent ones in a Karnaugh map?",
+    "a": "Variables changing within a group can be eliminated.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why use Gray-code ordering on Karnaugh maps?",
+    "a": "Adjacent cells differ in only one input.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why does a full adder need a carry-in?",
+    "a": "It must incorporate a carry from a lower-order bit.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Simplify A OR (A AND B).",
+    "a": "A.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Evaluate A XOR B XOR C for A=1, B=1, C=0.",
+    "a": "0.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Calculate sum and carry for a full adder with inputs 1, 1, 1.",
+    "a": "Sum 1, carry 1.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Simplify (A AND B) OR (A AND NOT B).",
+    "a": "A, by factoring A and using B OR NOT B = 1.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Construct NOT A using only NAND.",
+    "a": "A NAND A.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is the purpose of the Computer Misuse Act 1990?",
+    "a": "Criminalises specified unauthorised access and interference with computers.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is personal data?",
+    "a": "Information relating to an identified or identifiable living individual.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is a data controller?",
+    "a": "The party determining purposes and means of processing personal data.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is a data processor?",
+    "a": "A party processing personal data on behalf of a controller.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Which law protects original software expression in the UK?",
+    "a": "Copyright, Designs and Patents Act 1988.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What does a software licence specify?",
+    "a": "Permissions and conditions for using or distributing software.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why does access permission matter even if no files are changed?",
+    "a": "Unauthorised access itself may be an offence.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why should a data controller minimise collected data?",
+    "a": "Only data necessary for the stated purpose should be processed.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why must personal data be kept accurate?",
+    "a": "Incorrect data can harm individuals and breach data protection principles.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why is buying a software copy not the same as owning its copyright?",
+    "a": "A licence grants specified use rights; copyright ownership normally remains with the rights holder.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "An employee accesses another person's account without permission. Which act may apply?",
+    "a": "Computer Misuse Act 1990.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "A company stores obsolete personal records indefinitely without justification. Which principle is implicated?",
+    "a": "Storage limitation.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "A developer distributes a proprietary application without permission. Which legal area is implicated?",
+    "a": "Copyright.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Explain why consent is not always the correct lawful basis for processing school records.",
+    "a": "Other lawful bases may apply, such as legal obligation or public task; consent must be freely given and withdrawable.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "A search company receives a lawful request to remove personal data. Why might the right not be absolute?",
+    "a": "Exceptions and competing legal obligations or public interests may apply.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is algorithmic bias?",
+    "a": "Systematic unfairness in automated decisions or outputs.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is surveillance?",
+    "a": "Monitoring people's activities or communications.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is accessibility?",
+    "a": "Designing technology so people with differing needs can use it.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is electronic waste?",
+    "a": "Discarded electrical or electronic equipment.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is censorship?",
+    "a": "Restriction of access to or publication of information.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is software piracy?",
+    "a": "Unauthorised copying or distribution of software.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why can automation cause structural unemployment?",
+    "a": "Some roles become unnecessary while workers may lack skills for new roles.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why can facial recognition produce unequal outcomes?",
+    "a": "Training data and model design may produce different error rates across groups.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why is privacy distinct from secrecy?",
+    "a": "Privacy concerns control over personal information even when nothing improper is hidden.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why does extending hardware life benefit the environment?",
+    "a": "Reduces demand for manufacturing and premature disposal.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "A recruitment model rejects applicants based on historical biased data. Identify the concern.",
+    "a": "Algorithmic discrimination.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "A website is unusable with a screen reader. Identify the issue.",
+    "a": "Accessibility exclusion.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "A council installs cameras in public spaces. Identify one benefit and one concern.",
+    "a": "Crime prevention or evidence; privacy or misuse of footage.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Explain why anonymised datasets can sometimes still create privacy risks.",
+    "a": "Linking datasets or rare attribute combinations can enable re-identification.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Evaluate a human review stage for automated loan decisions.",
+    "a": "Can catch errors and improve accountability, but adds delay, cost and possible human bias.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is a model?",
+    "a": "A representation of selected aspects of a real or conceptual system.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is a generalisation?",
+    "a": "A rule or solution applicable to a class of similar problems.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is a representation?",
+    "a": "A way of encoding or describing information.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is a relevant detail?",
+    "a": "Information needed to solve the defined problem.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is an abstract data type?",
+    "a": "A type specified by values and operations independently of implementation.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is a state?",
+    "a": "The relevant values describing a system at a particular time.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why can abstraction make algorithms reusable?",
+    "a": "It removes context-specific details, retaining common structure.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why might two models of one system differ?",
+    "a": "They serve different purposes and retain different relevant details.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why hide implementation details behind an interface?",
+    "a": "Users can operate on an abstraction without depending on internal representation.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why is over-abstraction risky?",
+    "a": "Essential constraints or details may be lost.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Model a library book loan. Give two essential attributes and one irrelevant detail.",
+    "a": "Book ID and due date; colour of shelf is usually irrelevant.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Represent friendship links without geographic positions. Choose a structure.",
+    "a": "Graph.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "A game ignores air resistance for simple motion. Identify the technique.",
+    "a": "Abstraction.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Explain why a model suitable for traffic routing might be unsuitable for predicting emissions.",
+    "a": "Routing may omit vehicle types, acceleration and fuel consumption needed for emissions.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Design an abstraction for a queue that permits implementation changes.",
+    "a": "Expose enqueue, dequeue, peek and empty operations without exposing internal array or links.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is a postcondition?",
+    "a": "A property guaranteed after successful execution if preconditions hold.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is an input constraint?",
+    "a": "A restriction on permissible input values.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is an output specification?",
+    "a": "A description of the result a process must produce.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is memoisation?",
+    "a": "Caching function results keyed by input.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is a reusable component?",
+    "a": "A component designed for use in multiple solutions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is an interface?",
+    "a": "A defined boundary describing how components communicate.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why plan for invalid inputs?",
+    "a": "To avoid unpredictable failure and provide appropriate handling.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why identify dependencies before implementation?",
+    "a": "They determine prerequisites and sequencing.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why can caching trade memory for speed?",
+    "a": "Stored results avoid repeated computation or retrieval but occupy space.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why define interfaces before teams develop modules?",
+    "a": "Independent work can proceed against agreed contracts.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "State a precondition for integer division a DIV b.",
+    "a": "b must not be zero.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "State a postcondition for a successful ascending sort.",
+    "a": "Output contains the same elements in non-decreasing order.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "A pure function repeatedly computes Fibonacci values. Suggest a technique to avoid recomputation.",
+    "a": "Memoisation.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why may caching an API response cause incorrect behaviour?",
+    "a": "The underlying data may change, so cached data becomes stale without suitable invalidation.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "A search API accepts user input. Specify two useful preconditions and a failure outcome.",
+    "a": "Query type and length limits; return a defined validation error if violated.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is a subproblem?",
+    "a": "A smaller part of a larger problem.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is a hierarchy chart?",
+    "a": "A diagram showing decomposition into modules and submodules.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is sequence?",
+    "a": "Executing instructions in order.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is iteration?",
+    "a": "Repeating instructions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is selection?",
+    "a": "Choosing a path based on a condition.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is a function?",
+    "a": "A subprogram that returns a value.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why arrange steps in a logical order?",
+    "a": "Later steps may depend on results produced earlier.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why test modules individually?",
+    "a": "Faults can be isolated before integration.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why avoid duplicating procedures?",
+    "a": "Changes can be made once and reused consistently.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why distinguish input, processing and output?",
+    "a": "Clarifies responsibilities and supports design and testing.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Decompose a checkout system into three modules.",
+    "a": "Calculate basket total, process payment, produce receipt.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "A receipt must include payment confirmation. Which step must precede receipt generation?",
+    "a": "Payment confirmation.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Which construct repeats reading records until end of file?",
+    "a": "Iteration with a termination condition.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Explain why overly large modules hinder maintainability.",
+    "a": "Multiple responsibilities make changes harder to isolate and tests more complex.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Design a procedural breakdown for importing marks and calculating class statistics.",
+    "a": "Read file, validate records, store valid marks, calculate statistics, report results and errors.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a predicate?",
+    "a": "An expression or function evaluating to true or false.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a logical operator?",
+    "a": "An operator combining or negating truth values.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is an invariant?",
+    "a": "A property that remains true at specified points during execution.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a branch?",
+    "a": "An alternative control-flow path.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a compound condition?",
+    "a": "A condition composed of multiple Boolean expressions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a nested decision?",
+    "a": "A decision evaluated inside another decision branch.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why test boundary values in decisions?",
+    "a": "Small comparison errors often appear at transition points.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why can short-circuit evaluation prevent division by zero?",
+    "a": "A denominator check can stop evaluation of a later unsafe expression.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why are mutually exclusive conditions useful?",
+    "a": "Only one conflicting outcome can be selected.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why use logical equivalences?",
+    "a": "Simplifies conditions while preserving their outputs.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Is x >= 5 AND x < 10 true when x=10?",
+    "a": "False.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Negate the condition x > 3 OR y = 0.",
+    "a": "x <= 3 AND y != 0.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Write a condition allowing ages 13 to 17 inclusive.",
+    "a": "age >= 13 AND age <= 17.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Explain why x > 5 OR x < 10 is always true for real x.",
+    "a": "Every real number satisfies at least one inequality; their excluded ranges do not overlap.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Rewrite a condition safely checking that a list is non-empty before accessing its first element.",
+    "a": "len(items) > 0 AND items[0] meets the condition, using short-circuit evaluation.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a thread?",
+    "a": "An execution stream within a process.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a critical section?",
+    "a": "Code accessing shared resources that requires controlled concurrent access.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is mutual exclusion?",
+    "a": "Ensuring only one execution stream enters a protected section at a time.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is deadlock?",
+    "a": "Tasks wait indefinitely for resources held by one another.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is synchronisation?",
+    "a": "Coordinating execution or shared-state access among tasks.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is task dependency?",
+    "a": "A requirement that one task complete or produce a result before another can proceed.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why can concurrency improve responsiveness on one core?",
+    "a": "Tasks can interleave so one waiting for I/O does not block all progress.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why is shared mutable data risky?",
+    "a": "Interleaved reads and writes can produce inconsistent results.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why may locking reduce performance?",
+    "a": "Waiting and coordination can serialize work.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why is concurrency not identical to parallelism?",
+    "a": "Concurrency concerns overlapping progress; parallelism requires simultaneous execution.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "A task downloads a file while another updates a progress bar. What technique is illustrated?",
+    "a": "Concurrency.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Two threads increment a shared counter from 10 without coordination, both reading 10 first. Possible final value?",
+    "a": "11 instead of 12.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Tasks A and B each hold a resource required by the other. Identify the problem.",
+    "a": "Deadlock.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Suggest a way to avoid deadlock when acquiring two locks.",
+    "a": "Require every task to acquire locks in the same global order.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Two independent computations take 6 and 4 seconds, followed by a 2-second dependent task. Ideal parallel completion time?",
+    "a": "8 seconds.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a recursive call?",
+    "a": "A subprogram calling itself directly or indirectly.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a global variable?",
+    "a": "A variable accessible across the relevant wider program scope.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is passing by reference?",
+    "a": "Passing access to an existing object or variable rather than an independent copy, depending on language semantics.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is passing by value?",
+    "a": "Passing a copy of a value to a subprogram.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a return value?",
+    "a": "A result supplied to the caller by a function.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a call stack?",
+    "a": "A stack storing active subprogram call information.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why can deep recursion cause stack overflow?",
+    "a": "Each active call may require a stack frame.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why prefer local variables for temporary data?",
+    "a": "Limits scope and reduces unintended interference.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why does a recursive function need progress towards its base case?",
+    "a": "Otherwise calls may continue indefinitely.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why use an object-oriented design for multiple similar entities?",
+    "a": "Classes define reusable state and behaviour for instances.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is returned by f(3) if f(0)=1 and f(n)=n*f(n-1)?",
+    "a": "6.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What does Python print after x=5; x+=2; print(x)?",
+    "a": "7.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "A function receives a mutable list and appends 4. In Python, what happens to the caller's list?",
+    "a": "It is modified because both references refer to the same list.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Explain why passing a large object by reference can be efficient but risky.",
+    "a": "Avoids copying overhead but permits shared mutation or aliasing.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Compare iterative and recursive tree traversal.",
+    "a": "Recursion naturally follows tree structure but consumes call-stack space; iteration can use an explicit stack.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is a computational problem?",
+    "a": "A task defined by inputs and desired outputs that may be solved computationally.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is divide and conquer?",
+    "a": "Splitting a problem into smaller subproblems, solving and combining results.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is pipelining as a computational method?",
+    "a": "Overlapping stages of a sequence of tasks.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is visualisation?",
+    "a": "Presenting information visually to reveal patterns or aid understanding.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is an optimisation problem?",
+    "a": "Finding the best feasible solution according to a defined objective.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is a brute-force method?",
+    "a": "Systematically considering candidates without using substantial problem-specific shortcuts.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why does divide and conquer suit merge sort?",
+    "a": "Independent halves can be sorted then merged.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why use heuristics for large search spaces?",
+    "a": "They can find useful solutions faster when exhaustive search is impractical.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why does backtracking need to retain previous choices?",
+    "a": "To restore state when exploring alternative paths.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why visualise large datasets?",
+    "a": "Patterns, anomalies and relationships may be easier to identify.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "A maze solver reverses direction at dead ends and tries other paths. Name the technique.",
+    "a": "Backtracking.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "A route planner uses straight-line distance to estimate remaining travel. Identify the technique.",
+    "a": "Heuristic.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "A program splits an array into halves until each has one element. Identify the paradigm.",
+    "a": "Divide and conquer.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why can a greedy choice fail to produce an optimal global solution?",
+    "a": "A locally best choice may prevent a better later combination.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Compare exhaustive search and heuristic search for a difficult scheduling problem.",
+    "a": "Exhaustive search can guarantee an optimum if completed, but is costly; heuristics may provide faster approximate solutions.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is time complexity?",
+    "a": "Growth of computational work with input size.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is space complexity?",
+    "a": "Growth of memory requirements with input size.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is a stable sort?",
+    "a": "A sort preserving relative order of records with equal keys.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is a pivot in quicksort?",
+    "a": "A value used to partition elements.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is breadth-first search?",
+    "a": "Graph traversal exploring vertices by increasing edge distance from the start.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is depth-first search?",
+    "a": "Graph traversal exploring along a branch before backtracking.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why does insertion sort suit nearly sorted lists?",
+    "a": "Few elements require movement.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why can quicksort have quadratic worst-case time?",
+    "a": "Repeated highly unbalanced partitions reduce problem size slowly.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why does BFS use a queue?",
+    "a": "FIFO ordering processes earlier-discovered vertices first.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why does Dijkstra's algorithm require non-negative edge weights?",
+    "a": "A settled shortest distance must not later improve through a negative edge.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "For an O(n²) algorithm, approximately how does work change when n doubles?",
+    "a": "It quadruples.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "After one left-to-right ascending bubble-sort pass on [4,1,3,2], give the list.",
+    "a": "[1,3,2,4].",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Binary search [2,4,6,8,10,12,14] for 12. Give middle values checked using the lower midpoint.",
+    "a": "8, 12.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Explain why an O(n log n) algorithm may be slower than O(n²) for small inputs.",
+    "a": "Constant factors and overhead can outweigh asymptotic growth differences at small sizes.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "When is BFS preferable to Dijkstra for shortest paths?",
+    "a": "When all edges have equal cost, BFS finds shortest paths by edge count with less overhead.",
+    "kind": "Challenge"
   }
 ];
