@@ -6277,5 +6277,901 @@ window.QUESTION_BANK=[
     "q": "Why is equality testing on calculated floating-point values sometimes unreliable?",
     "a": "Rounding errors can make mathematically equal results differ in stored representation.",
     "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a record?",
+    "a": "A collection of related named fields, potentially of different types.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is an array?",
+    "a": "An indexed collection of elements, typically of one type.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a tuple?",
+    "a": "An ordered collection of values, typically fixed or immutable in languages such as Python.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a two-dimensional array?",
+    "a": "An array accessed using two indices.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a directed graph?",
+    "a": "A graph whose edges have direction.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a weighted graph?",
+    "a": "A graph with values such as costs assigned to edges.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a tree root?",
+    "a": "The top node with no parent.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a leaf node?",
+    "a": "A node with no children.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a binary tree?",
+    "a": "A tree in which each node has at most two children.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is an adjacency matrix?",
+    "a": "A matrix recording connections between pairs of vertices.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a priority queue?",
+    "a": "A queue that removes items according to priority rather than arrival alone.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "What is a hash function in a hash table?",
+    "a": "A function mapping keys to table positions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why use a record rather than parallel arrays for a person's details?",
+    "a": "Keeps related fields together and avoids index mismatches.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why can an array provide constant-time indexed access?",
+    "a": "Address is calculated from base, index and element size.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why can inserting into the middle of an array be costly?",
+    "a": "Subsequent elements may need shifting.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why is a circular queue preferable to shifting an array on every dequeue?",
+    "a": "Indices wrap around, avoiding repeated element moves.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why check whether a stack is empty before popping?",
+    "a": "Prevents stack underflow.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why check whether a fixed-capacity queue is full before enqueueing?",
+    "a": "Prevents overflow or overwriting existing items.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why use a stack for undo operations?",
+    "a": "Most recent action must be undone first.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why use a queue for ordinary print jobs?",
+    "a": "FIFO ordering processes earlier requests first.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why does in-order traversal of a binary search tree yield sorted keys?",
+    "a": "It visits smaller keys, node, then larger keys.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why use a weighted graph for a transport network?",
+    "a": "Edges can represent distance, time or cost.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "A 3-row, 4-column array has how many elements?",
+    "a": "12.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "For a zero-indexed array of 8 elements, give last valid index.",
+    "a": "7.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "A stack has bottom A,B,C top. Push D then pop once. Give top.",
+    "a": "C.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "A circular queue uses indices 0–5. Rear is 5; next index?",
+    "a": "0.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "A hash table has 7 slots and h(k)=k MOD 7. Index for key 23?",
+    "a": "2.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "A BST root is 9, left child 4, right child 12. Give in-order traversal.",
+    "a": "4,9,12.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "A singly linked list A→B→C needs B removed. Which reference changes?",
+    "a": "A.next is set to C.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "A priority queue always serves urgent requests. How might normal requests starve?",
+    "a": "A continuous stream of higher-priority items can prevent low-priority ones being served.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Why is a hash table not suitable when sorted traversal is the main operation?",
+    "a": "Hash placement does not preserve key ordering.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.2 Data structures",
+    "q": "Choose a structure for nested bracket matching and justify.",
+    "a": "Stack: opening brackets are stored and matched in reverse order.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is Boolean algebra?",
+    "a": "Algebra of truth values and logical operations.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is a conjunction?",
+    "a": "An AND operation.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is a disjunction?",
+    "a": "An OR operation.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is negation?",
+    "a": "A NOT operation.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is an identity law for AND?",
+    "a": "A AND 1 = A.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is an identity law for OR?",
+    "a": "A OR 0 = A.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is the complement law for OR?",
+    "a": "A OR NOT A = 1.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is the complement law for AND?",
+    "a": "A AND NOT A = 0.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is the idempotent law for AND?",
+    "a": "A AND A = A.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is the idempotent law for OR?",
+    "a": "A OR A = A.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is double negation?",
+    "a": "NOT NOT A = A.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "What is the sum output of a half adder?",
+    "a": "A XOR B.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why does a truth table with three inputs have eight rows?",
+    "a": "Each of three Boolean inputs has two states: 2^3.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why can Boolean simplification reduce hardware cost?",
+    "a": "Fewer operations can require fewer gates and interconnections.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why do Karnaugh map groups have sizes that are powers of two?",
+    "a": "Grouping eliminates variables across all their combinations.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why can opposite edges of a Karnaugh map be adjacent?",
+    "a": "Gray-code ordering wraps around.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why may Karnaugh map groups overlap?",
+    "a": "A cell can contribute to multiple groups when simplifying the expression.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why is XOR useful in a binary adder?",
+    "a": "It produces 1 when exactly one of two inputs is 1.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why does a half adder not suffice for an arbitrary multi-bit addition stage?",
+    "a": "It lacks a carry-in input.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why are NOR gates functionally complete?",
+    "a": "NOT, OR and AND can be built from NOR alone.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why use parentheses in Boolean expressions?",
+    "a": "Makes evaluation order explicit.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Why can NAND output 0 only when both inputs are 1?",
+    "a": "It negates AND.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Evaluate NOR(0,0).",
+    "a": "1.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Evaluate NAND(1,0).",
+    "a": "1.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Apply De Morgan to NOT(A OR B).",
+    "a": "NOT A AND NOT B.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Simplify A AND (B OR NOT B).",
+    "a": "A.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Simplify (A OR B) AND (A OR NOT B).",
+    "a": "A.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "A two-input truth table outputs 0,1,1,0 in order 00,01,10,11. Name gate.",
+    "a": "XOR.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Full adder inputs A=1,B=0,Cin=1. Give sum and carry.",
+    "a": "Sum 0, carry 1.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Create an AND operation using only NAND gates.",
+    "a": "Let X=A NAND B; output X NAND X.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "Give a simplified expression true when exactly one of A and B is true.",
+    "a": "A XOR B, or (A AND NOT B) OR (NOT A AND B).",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.3 Boolean algebra",
+    "q": "A three-variable Karnaugh map has all four cells with A=1 set, others clear. Simplify.",
+    "a": "A.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What does UK GDPR regulate?",
+    "a": "Processing of personal data.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Name the UK regulator for data protection.",
+    "a": "Information Commissioner's Office.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is a data subject?",
+    "a": "An identified or identifiable individual to whom personal data relates.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is a lawful basis for processing?",
+    "a": "A legally recognised justification for processing personal data.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is purpose limitation?",
+    "a": "Personal data is collected for specified purposes and not incompatibly reused.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is data minimisation?",
+    "a": "Collecting only personal data adequate, relevant and necessary.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is storage limitation?",
+    "a": "Keeping identifiable data no longer than necessary.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is the accuracy principle?",
+    "a": "Keeping personal data accurate and up to date where necessary.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is accountability under UK GDPR?",
+    "a": "Responsibility for complying and being able to demonstrate compliance.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is a subject access request?",
+    "a": "Request by a person for access to their personal data and associated information.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is intellectual property?",
+    "a": "Legal rights protecting creations and other recognised intellectual assets.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "What is copyright infringement?",
+    "a": "Using protected material without permission or applicable legal exception.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why use role-based access for personal records?",
+    "a": "Limits exposure to those needing authorised access.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why document why personal data is collected?",
+    "a": "Supports purpose limitation and accountability.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why might data protection require encryption?",
+    "a": "Appropriate security measures can reduce unauthorised disclosure.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why must organisations have a retention policy?",
+    "a": "Avoid keeping personal information beyond necessary purposes.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why is publicly visible personal data still potentially protected?",
+    "a": "Public availability does not automatically remove data protection obligations.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why can installing unlicensed software breach copyright?",
+    "a": "Copying or use may exceed the rights granted.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why is an open-source licence still legally relevant?",
+    "a": "It grants permission subject to specific conditions.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why must penetration testers obtain authorisation?",
+    "a": "Otherwise testing may involve unauthorised access.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why should personal-data breaches be assessed quickly?",
+    "a": "Some require prompt regulatory and individual notification under applicable rules.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why can pseudonymised data still be personal data?",
+    "a": "Individuals may remain identifiable using additional information.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "An app asks for date of birth although it only needs age eligibility. Which principle is relevant?",
+    "a": "Data minimisation.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "A school corrects a wrong address in its system. Which principle?",
+    "a": "Accuracy.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "A company reuses customer information for an unrelated purpose without suitable justification. Which principle?",
+    "a": "Purpose limitation.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "A former employee retains access after leaving. Suggest a control.",
+    "a": "Revoke accounts and access rights promptly.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "A user requests a copy of their personal information. Name the right.",
+    "a": "Right of access.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "A developer wants to reuse a proprietary code module. What should they check first?",
+    "a": "Copyright permission and licence terms.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "A person intentionally disrupts a computer system without permission. Which legislation may apply?",
+    "a": "Computer Misuse Act 1990.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "A firm claims a database is anonymous because names are removed, but retains unique ID and lookup table. Evaluate.",
+    "a": "It is likely pseudonymised and still personal data if people can be identified.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Why is security alone insufficient for lawful personal data processing?",
+    "a": "A lawful basis, purpose, transparency and other principles must also be satisfied.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.1 Legislation",
+    "q": "Compare copyright permission with attribution.",
+    "a": "Attribution credits a creator; it does not itself grant permission to copy.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is informed consent in an ethical context?",
+    "a": "Voluntary agreement based on adequate understanding.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is a conflict of interest?",
+    "a": "A competing interest that may compromise impartial judgement.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is an echo chamber?",
+    "a": "An environment reinforcing existing views through selective exposure.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is a filter bubble?",
+    "a": "Personalised information exposure that can limit alternative perspectives.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is digital exclusion?",
+    "a": "Inability to participate fully because of access, skills or accessibility barriers.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is planned obsolescence?",
+    "a": "Design or commercial practices encouraging premature replacement.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is a carbon footprint?",
+    "a": "Total associated greenhouse gas emissions expressed as CO2 equivalent.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is biometric data?",
+    "a": "Data derived from physical or behavioural characteristics used for identification or related purposes.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is algorithmic transparency?",
+    "a": "Making automated decision processes understandable or open to scrutiny.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is accountability in automated systems?",
+    "a": "Clear responsibility for decisions and their consequences.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is misinformation?",
+    "a": "False or misleading information, not necessarily spread deliberately.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "What is disinformation?",
+    "a": "False or misleading information deliberately spread to deceive.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why can targeted advertising raise privacy concerns?",
+    "a": "It may rely on detailed tracking and inferred personal characteristics.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why can unequal internet access affect educational outcomes?",
+    "a": "Some pupils lack equivalent resources or opportunities.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why does accessible design benefit more than disabled users?",
+    "a": "Features such as captions and clear navigation help in varied contexts.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why can recommendation algorithms amplify extreme content?",
+    "a": "Optimising engagement may promote attention-grabbing content.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why does automation create training needs?",
+    "a": "Workers may need new skills as tasks and roles change.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why can large data centres have environmental impacts?",
+    "a": "Electricity, cooling, water and hardware production consume resources.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why is electronic waste difficult to dispose of safely?",
+    "a": "It can contain hazardous substances and valuable recoverable materials.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why should automated decisions have an appeal process?",
+    "a": "Affected people can challenge errors or unfair outcomes.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why can workplace monitoring affect trust?",
+    "a": "Employees may feel excessively observed or lack autonomy.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Why is deleting data not always enough to undo online harm?",
+    "a": "Copies may remain elsewhere or have already affected people.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "An app only accepts spoken commands. Identify an inclusion problem.",
+    "a": "Users unable to speak may be excluded.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "A system offers lower credit limits to a protected group because of biased historical examples. Identify issue.",
+    "a": "Discrimination or algorithmic bias.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "A service requires a smartphone, excluding users without one. Name issue.",
+    "a": "Digital exclusion.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "An organisation refurbishes old laptops instead of discarding them. Give one environmental benefit.",
+    "a": "Reduced e-waste and new manufacturing demand.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "A social platform optimises viewing time. Give one possible ethical risk.",
+    "a": "Amplification of harmful content or compulsive use.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "A camera system falsely matches an innocent person. Give one consequence.",
+    "a": "Unfair investigation or denial of access.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "A company offers employees a monitoring-free break area. Which concern is addressed?",
+    "a": "Privacy and autonomy.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Evaluate a ban on anonymous online accounts.",
+    "a": "May reduce some abuse but threatens privacy, whistleblowing and vulnerable users.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Evaluate replacing human customer service with chatbots.",
+    "a": "May improve availability and cost but risks exclusion, poor escalation and job displacement.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.5.2 Moral and ethical issues",
+    "q": "Suggest a balanced policy for classroom AI tools.",
+    "a": "Allow transparent supported use, protect personal data, verify outputs and preserve independent learning.",
+    "kind": "Challenge"
   }
 ];
