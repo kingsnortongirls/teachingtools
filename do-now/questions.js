@@ -7173,5 +7173,901 @@ window.QUESTION_BANK=[
     "q": "Suggest a balanced policy for classroom AI tools.",
     "a": "Allow transparent supported use, protect personal data, verify outputs and preserve independent learning.",
     "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is an abstraction layer?",
+    "a": "An interface hiding lower-level implementation detail.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is physical abstraction?",
+    "a": "Representing physical objects or processes while retaining only relevant properties.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is representational abstraction?",
+    "a": "Using a simplified representation of information or a system.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is an abstract model's scope?",
+    "a": "The aspects of reality it represents and the conditions it addresses.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is a simulation?",
+    "a": "Execution of a model to explore system behaviour.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is a model parameter?",
+    "a": "An input value controlling model behaviour.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is an assumption in modelling?",
+    "a": "A condition accepted as true for the purposes of the model.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is fidelity in a model?",
+    "a": "How accurately the model represents relevant aspects of reality.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is procedural abstraction?",
+    "a": "Using a named operation without needing its internal steps.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is a data abstraction?",
+    "a": "Representing data through essential properties and operations.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is an interface contract?",
+    "a": "Agreed inputs, outputs and behaviour of a component.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "What is a domain model?",
+    "a": "A representation of relevant concepts and relationships in a problem area.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why is a map not a complete representation of the world?",
+    "a": "Its purpose determines which geographic features are retained.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why can an abstraction reduce cognitive load?",
+    "a": "Fewer irrelevant details need consideration.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why can a simulation be less expensive than a physical trial?",
+    "a": "It avoids some material, equipment and repeated setup costs.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why must model assumptions be documented?",
+    "a": "Users can judge when conclusions are valid.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why should an abstraction be revised if requirements change?",
+    "a": "Previously omitted properties may become relevant.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why can a function hide an algorithm?",
+    "a": "Callers need only know its inputs, outputs and contract.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why can different implementations share one abstract interface?",
+    "a": "The interface specifies behaviour rather than internal representation.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why might simplifying a weather model affect accuracy?",
+    "a": "Omitted interactions or local conditions may influence predictions.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why use a graph to represent transport links?",
+    "a": "Connectivity and costs matter more than physical vehicle details.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Why can a model of an exam timetable omit pupil names?",
+    "a": "Conflict detection may only need anonymous identifiers and enrolments.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "For a cinema seat-booking model, identify two essential fields.",
+    "a": "Seat identifier and availability status.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "For a road-distance map, is vehicle colour usually relevant?",
+    "a": "No, it does not affect the route distance.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "A bank balance model ignores the colour of the customer's card. What principle is used?",
+    "a": "Abstraction.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "For a weather simulation, give one meaningful model parameter.",
+    "a": "Initial temperature, pressure or wind speed.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Represent rooms connected by corridors for a shortest-path task.",
+    "a": "Vertices represent rooms, edges represent corridors.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "For a library late-fee calculation, identify a relevant input and an irrelevant property.",
+    "a": "Days overdue or return date is relevant; book cover colour is not.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Give a suitable abstraction of a thermostat.",
+    "a": "Current temperature, target temperature and heating on/off state.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "A route model retains distance but not congestion. Which decisions can it support and which might fail?",
+    "a": "It can compare distances, but may choose a slow route because travel times are omitted.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Compare a detailed flight simulator and a simplified airport scheduling model.",
+    "a": "Flight simulation requires aircraft dynamics; scheduling needs times, resources and constraints rather than aerodynamics.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.1 Thinking abstractly",
+    "q": "Explain why testing an algorithm on an abstract model may not prove real-world suitability.",
+    "a": "Model assumptions may omit conditions affecting behaviour outside the model.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is an input domain?",
+    "a": "The set of permitted input values.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is an output domain?",
+    "a": "The set of possible or permitted outputs.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is an exceptional condition?",
+    "a": "A situation outside normal execution requiring specific handling.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is a design constraint?",
+    "a": "A limit or requirement governing the solution.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is a cache hit?",
+    "a": "A requested item is found in the cache.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is cache invalidation?",
+    "a": "Marking or removing cached data that is no longer valid.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is a cache key?",
+    "a": "An identifier used to retrieve a cached value.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is a function signature?",
+    "a": "Declaration of a function's name and parameters, and often return type.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is a dependency in software?",
+    "a": "A component or resource another component requires.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is a reusable library?",
+    "a": "A collection of routines designed to be used by multiple programs.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is defensive design?",
+    "a": "Anticipating misuse, invalid inputs and failure during design.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "What is an interface specification?",
+    "a": "Description of how components interact and what behaviour they expect.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why specify whether an input may be empty?",
+    "a": "Algorithms may need different behaviour or validation for empty data.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why identify memory constraints before choosing an algorithm?",
+    "a": "Some solutions require more storage than available.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why estimate maximum input size in advance?",
+    "a": "It helps assess time and space requirements.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why define how errors will be reported?",
+    "a": "Callers can handle failures consistently.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why reuse a tested library rather than rewriting standard routines?",
+    "a": "Reduces development effort and may reduce defects.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why document the units of numerical inputs?",
+    "a": "Prevents incorrect calculations caused by unit mismatch.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why plan for unavailable external services?",
+    "a": "The system may need retries or a safe fallback.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why cache a frequently requested expensive result?",
+    "a": "Avoids repeated costly processing.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why might a cache need an expiry time?",
+    "a": "Stored values may become stale.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Why design interfaces to minimise dependencies?",
+    "a": "Changes can be isolated and components reused more easily.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "State a precondition for finding the maximum of a list.",
+    "a": "The list is non-empty and its items are comparable.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "State a postcondition for removing a given item from a list once when present.",
+    "a": "List length decreases by one and one occurrence is removed.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "State a precondition for binary search.",
+    "a": "The collection is sorted according to the search ordering.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "State a postcondition for a successful bank balance withdrawal of x.",
+    "a": "Balance decreases by x, assuming valid transaction and no fees.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "A function accepts distance in metres. What should happen if given an invalid negative distance?",
+    "a": "Reject or report it according to a defined contract.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "Choose a cache key for a pure function that takes two integer arguments.",
+    "a": "An ordered tuple containing both arguments.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "An app must work offline. Identify one design decision to make early.",
+    "a": "Store necessary data locally and define how later synchronisation works.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "A cached function reads the current time. Why can memoisation produce wrong answers?",
+    "a": "Identical explicit arguments can have different results as time changes.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "A sorting library's contract does not say whether it changes the input. Why does this matter?",
+    "a": "Callers may assume original data is unchanged; mutation can cause unintended side effects.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.2 Thinking ahead",
+    "q": "A system has a strict 100 ms response requirement. Explain why performance should be considered before implementation.",
+    "a": "Algorithm, resource and interface choices may need to support the deadline; late fixes may require redesign.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is a top-down design?",
+    "a": "Starting with the whole problem and decomposing it into smaller modules.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is bottom-up development?",
+    "a": "Building and combining smaller components into a larger solution.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is stepwise refinement?",
+    "a": "Repeatedly breaking tasks into more detailed steps.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is a module?",
+    "a": "A self-contained unit of a larger program.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is modularity?",
+    "a": "Organisation into separate components with defined responsibilities.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is a structure chart?",
+    "a": "Diagram showing modules and their hierarchical relationships.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is coupling?",
+    "a": "Degree of dependency between modules.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is cohesion?",
+    "a": "How closely the responsibilities of one module relate.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is a parameter?",
+    "a": "Named input to a subprogram.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is an argument?",
+    "a": "Actual value supplied to a parameter.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is a flowchart process symbol?",
+    "a": "A rectangle representing an operation.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "What is a flowchart input/output symbol?",
+    "a": "A parallelogram.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why use top-down decomposition for a complex problem?",
+    "a": "Makes the problem manageable and identifies necessary subproblems.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why is high cohesion desirable?",
+    "a": "A module with one clear purpose is easier to understand, test and reuse.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why is low coupling desirable?",
+    "a": "Changes in one module are less likely to affect others.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why should modules have clear names?",
+    "a": "Communicates their purpose and aids maintenance.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why distinguish functions returning results from procedures performing actions?",
+    "a": "Clarifies how the subprogram is used and its contract.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why avoid hidden global dependencies between modules?",
+    "a": "They complicate reuse, debugging and testing.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why use a flowchart before writing complex selection?",
+    "a": "It makes alternative routes and decisions visible.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why check the termination condition of a loop during design?",
+    "a": "Prevents non-termination or premature exit.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why can a hierarchy chart help teams share work?",
+    "a": "Different modules can be assigned to different developers.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why define a module's inputs and outputs during decomposition?",
+    "a": "Allows modules to be designed and integrated consistently.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Break a quiz app into three major modules.",
+    "a": "Load questions, run quiz, calculate/report score.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Decompose a login routine into three operations.",
+    "a": "Read credentials, validate/verify, grant access or reject.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Choose a flowchart shape for comparing a score to a pass mark.",
+    "a": "Decision diamond.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Choose a construct for processing exactly ten records.",
+    "a": "Count-controlled iteration.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Choose a construct for reading until a valid answer is entered.",
+    "a": "Condition-controlled iteration.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Give the order for reading a temperature, converting it and displaying it.",
+    "a": "Read, convert, display.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "A function calculateTax(price,rate) is called with (100,0.2). Identify the arguments.",
+    "a": "100 and 0.2.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "A single module handles login, calculations, reports and file saving. Suggest a better design.",
+    "a": "Separate responsibilities into authentication, calculation, reporting and persistence modules.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Why might a very fine-grained decomposition become counterproductive?",
+    "a": "Too many tiny interfaces and calls can obscure the overall logic and add complexity.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.3 Thinking procedurally",
+    "q": "Design a hierarchy for an online shop's order process.",
+    "a": "Order process: validate basket, calculate total, check stock, handle payment, confirm order and update stock.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a Boolean expression?",
+    "a": "An expression evaluating to true or false.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a relational operator?",
+    "a": "An operator comparing two values.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What does a logical AND require?",
+    "a": "Both operands must be true.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What does logical OR require?",
+    "a": "At least one operand must be true.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What does logical NOT do?",
+    "a": "Inverts a truth value.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is exclusive OR?",
+    "a": "True when exactly one of two operands is true.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a decision table?",
+    "a": "A table mapping combinations of conditions to actions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a loop condition?",
+    "a": "A predicate controlling whether repetition continues or stops.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a counter-controlled loop?",
+    "a": "A loop repeating a specified number of times.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a sentinel value?",
+    "a": "Special input marking the end of processing.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is an unreachable branch?",
+    "a": "A control path that cannot execute under possible conditions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "What is a tautology?",
+    "a": "A logical expression always true.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why distinguish equality from assignment in code?",
+    "a": "Testing a value is different from changing it.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why is operator precedence important in compound conditions?",
+    "a": "Different grouping can produce different decisions.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why use parentheses even when precedence is known?",
+    "a": "Makes intended grouping clearer to readers.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why can a condition be redundant?",
+    "a": "Its outcome is already implied by earlier conditions.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why use ELSE when outcomes are exhaustive?",
+    "a": "It handles cases not satisfying preceding conditions without a duplicate test.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why does a loop need a changing condition or explicit termination?",
+    "a": "Otherwise the stopping condition may never be met.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why should a decision table include all relevant input combinations?",
+    "a": "Prevents unspecified outcomes.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why use AND rather than OR for two required eligibility checks?",
+    "a": "Both conditions must hold.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why should validation conditions be checked before processing input?",
+    "a": "Invalid values could otherwise cause incorrect results or failure.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why can nested decisions be harder to test?",
+    "a": "Multiple combinations of paths and conditions are possible.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Evaluate x != 4 AND x <= 7 for x=4.",
+    "a": "False.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Evaluate NOT(x >= 3) for x=2.",
+    "a": "True.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Evaluate (A OR B) AND NOT C for A=0,B=1,C=1.",
+    "a": "False.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Write a condition accepting scores below 0 or above 100 as invalid.",
+    "a": "score < 0 OR score > 100.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Negate x >= 10 AND y < 5.",
+    "a": "x < 10 OR y >= 5.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "A loop runs while n>0 and subtracts 2 each time; n starts at 5. How many iterations?",
+    "a": "3.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "A student needs attendance >=90 and score >=60. Write eligibility condition.",
+    "a": "attendance >= 90 AND score >= 60.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Why is x < 0 AND x > 100 unsuitable for rejecting out-of-range scores?",
+    "a": "No value satisfies both; use OR instead.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "Given IF x>0 then IF x<0, can the inner true branch run?",
+    "a": "No, the two conditions contradict one another.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.4 Thinking logically",
+    "q": "A loop checks password validity using OR between two required checks. Explain the fault.",
+    "a": "It accepts passwords satisfying only one rule; AND is needed if both are mandatory.",
+    "kind": "Challenge"
   }
 ];
