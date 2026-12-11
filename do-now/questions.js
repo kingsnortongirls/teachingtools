@@ -8069,5 +8069,901 @@ window.QUESTION_BANK=[
     "q": "A loop checks password validity using OR between two required checks. Explain the fault.",
     "a": "It accepts passwords satisfying only one rule; AND is needed if both are mandatory.",
     "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a concurrent task?",
+    "a": "A task making progress during an overlapping period with another task.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a parallel task?",
+    "a": "A task executing simultaneously with another task.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a process dependency graph?",
+    "a": "A graph showing tasks and prerequisite relationships.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a lock?",
+    "a": "A mechanism controlling access to a shared resource.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a semaphore?",
+    "a": "A synchronisation mechanism controlling access using permits or a counter.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is atomicity of an operation?",
+    "a": "The operation appears indivisible to other execution streams.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a shared resource?",
+    "a": "Data or equipment accessed by multiple tasks.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a context switch?",
+    "a": "Saving one task's execution state and restoring another's.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a blocked thread?",
+    "a": "A thread unable to continue until an event or resource becomes available.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a runnable task?",
+    "a": "A task eligible to execute when processor time is available.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a critical path in a dependency graph?",
+    "a": "The longest chain of dependent tasks determining minimum completion time.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "What is a join operation for threads?",
+    "a": "Waiting for a thread to complete before continuing.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why might a user interface freeze during lengthy synchronous work?",
+    "a": "The interface cannot process events while its execution thread is occupied.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why can independent I/O requests overlap?",
+    "a": "One task can make progress while another waits for a device or network.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why does sharing read-only data usually require less coordination than shared mutable data?",
+    "a": "Concurrent reads do not overwrite one another.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why might a lock need to be released even when a task fails?",
+    "a": "Otherwise other tasks may wait indefinitely.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why is acquiring multiple locks risky?",
+    "a": "Inconsistent acquisition order can create circular waiting.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why should critical sections be short?",
+    "a": "Reduces contention and time other tasks spend waiting.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why might excessive threads reduce performance?",
+    "a": "Scheduling, memory and synchronisation overhead increase.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why can parallel tasks finish in an unpredictable order?",
+    "a": "Different execution durations and scheduling decisions.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why identify task dependencies before attempting parallel execution?",
+    "a": "Dependent work cannot safely begin before required results are ready.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why might concurrent programs be difficult to reproduce during testing?",
+    "a": "Different interleavings can produce different outcomes.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Three independent tasks last 3,5,7 seconds. With three processors and no overhead, total time?",
+    "a": "7 seconds.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Task B depends on A, taking 4 and 6 seconds respectively. Earliest total duration?",
+    "a": "10 seconds.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "A takes 3s; B and C depend on A and take 4s and 6s; both can run together. Earliest finish?",
+    "a": "9 seconds.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "A background thread downloads data while the interface responds to clicks. Name the approach.",
+    "a": "Concurrency.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Two workers attempt to book the last seat simultaneously. What must be protected?",
+    "a": "The availability check and reservation update together.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "A task waits for a disk read while another executes. Is this necessarily parallel CPU execution?",
+    "a": "No; tasks can overlap without simultaneous CPU execution.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "A thread must use a result produced by another thread. Suggest a coordination mechanism.",
+    "a": "Join, completion event or another suitable synchronisation primitive.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Two tasks acquire locks X and Y in opposite order. Suggest a prevention rule.",
+    "a": "Require both to acquire locks in the same order.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "Why does adding a lock around only the final write not necessarily fix a lost-update problem?",
+    "a": "Both threads may read the same old value; the whole read-modify-write sequence needs coordination.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.1.5 Thinking concurrently",
+    "q": "A program spends 90% of its time in a serial dependency chain. Is adding many processors likely to help greatly?",
+    "a": "No; the serial portion dominates and limits potential speed-up.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a programming paradigm?",
+    "a": "A style or model of organising computation and program design.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is an instance variable?",
+    "a": "State belonging to a particular object.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a class variable?",
+    "a": "State associated with a class and potentially shared by its instances.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a setter method?",
+    "a": "A method used to change an attribute, often with validation.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a getter method?",
+    "a": "A method returning an attribute or derived value.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a stack frame?",
+    "a": "Storage for information associated with an active subprogram call.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a recursive case?",
+    "a": "A case reducing a problem and invoking the recursive routine again.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a nested loop?",
+    "a": "A loop contained within another loop.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a procedure call?",
+    "a": "Transfer of control to a named subprogram.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a side effect?",
+    "a": "A change beyond returning a result, such as modifying state or writing output.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is an exception?",
+    "a": "An abnormal event represented through a language's error-handling mechanism.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is a pure function?",
+    "a": "A function with no observable side effects whose result depends only on inputs.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why does recursion use a call stack?",
+    "a": "Stores information needed to resume each suspended call.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why can iteration use less memory than naive recursion?",
+    "a": "It may reuse a fixed set of variables rather than create many frames.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why pass data as parameters instead of using globals?",
+    "a": "Makes dependencies explicit and improves reuse and testing.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why can a return statement end a function early?",
+    "a": "It transfers control and a possible result back to the caller.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why distinguish a class from an object?",
+    "a": "The class defines structure and behaviour; objects are concrete instances.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why use constructors to establish valid initial state?",
+    "a": "Objects can start with required attributes and invariants.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why can an overridden method be invoked through a common interface?",
+    "a": "Runtime dispatch can select the implementation for the actual object.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why use exceptions to separate failure handling from normal logic?",
+    "a": "Makes unusual paths explicit and keeps routine processing clearer.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why can nested iteration be expensive?",
+    "a": "The inner loop may execute for every outer iteration.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why use a named constant rather than a magic number?",
+    "a": "Communicates meaning and allows consistent changes.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What does Python print: print(17//5, 17%5)?",
+    "a": "3 2.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What is the final list after a=[2,4,6]; a[1]=9?",
+    "a": "[2,9,6].",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "How many times does an inner statement run for outer range(3) and inner range(4)?",
+    "a": "12.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "If f(n)=0 for n=0, otherwise n+f(n-1), evaluate f(4).",
+    "a": "10.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "A recursive countdown subtracts 1 from n until n==0. What happens for n=-1?",
+    "a": "It moves away from the base case and may exhaust the call stack.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "What prints in Python: x=3; print(x>2 and x<5)?",
+    "a": "True.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Class Account has deposit(amount). Which attribute should the method update?",
+    "a": "The account object's balance.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Why is naive recursive Fibonacci inefficient?",
+    "a": "It repeatedly solves overlapping subproblems; memoisation or iteration avoids redundant calls.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Two objects refer to the same mutable list. Why can changing one object's list affect the other?",
+    "a": "Both references identify the same underlying object.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.1 Programming techniques",
+    "q": "Explain when composition is preferable to inheritance in a program modelling a car and engine.",
+    "a": "A car has an engine rather than being an engine, so composition represents the relationship.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is problem recognition?",
+    "a": "Identifying the nature and requirements of a problem and whether it is computationally tractable.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is pattern recognition?",
+    "a": "Identifying common structures or recurring characteristics.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is a problem instance?",
+    "a": "A specific set of input values for a general problem.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is a solution space?",
+    "a": "The set of candidate solutions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is a feasible solution?",
+    "a": "A candidate satisfying the problem's constraints.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is an objective function?",
+    "a": "A measure used to evaluate and compare candidate solutions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is a greedy algorithm?",
+    "a": "An approach selecting a locally best available choice at each step.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is an exhaustive search?",
+    "a": "Considering every candidate required to guarantee finding an existing or optimal solution.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is a pruning step?",
+    "a": "Eliminating candidates or branches that need not be explored.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is an approximate solution?",
+    "a": "A solution close to the desired result without necessarily being exact or optimal.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is a data-mining association?",
+    "a": "A recurring relationship between items or attributes in data.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "What is a computational simulation?",
+    "a": "An executable model used to investigate a system or process.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why recognise similar problems before developing a new solution?",
+    "a": "An existing algorithm or design may be reusable.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why does decomposition help with a large computational problem?",
+    "a": "Smaller subproblems are easier to reason about and implement.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why is a brute-force solution useful as a reference implementation?",
+    "a": "It is often straightforward to verify on small inputs and compare against optimised methods.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why might a brute-force method be unsuitable for large inputs?",
+    "a": "The candidate space may grow too rapidly.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why can pruning improve search performance?",
+    "a": "Avoids exploring branches that cannot yield useful solutions.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why does divide and conquer often require a combining stage?",
+    "a": "Results of solved subproblems must form the complete answer.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why might a heuristic need evaluation against known solutions?",
+    "a": "Its accuracy or solution quality is not always guaranteed.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why can data mining reveal useful business patterns?",
+    "a": "Large datasets may contain relationships not obvious through manual inspection.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why does correlation found by data mining not prove causation?",
+    "a": "Other variables or coincidence may explain the relationship.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why should simulations be validated against observations?",
+    "a": "Checks whether model behaviour is sufficiently representative for its purpose.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "A program enumerates every ordering of five deliveries. What search approach?",
+    "a": "Exhaustive search.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "A route algorithm always chooses the nearest unvisited location. What approach?",
+    "a": "Greedy heuristic.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "A crossword solver undoes a word when no further word fits. Name method.",
+    "a": "Backtracking.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "A retailer discovers bread and butter frequently appear in the same baskets. Name technique.",
+    "a": "Data mining, association analysis.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "A chart displays sales against advertising spend. What relationship might it help identify?",
+    "a": "Correlation.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "A solution splits an input, recursively solves independent halves, then combines results. Name method.",
+    "a": "Divide and conquer.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "A factory uses simulated production runs to test staffing levels. Give one advantage.",
+    "a": "Can explore options without disrupting actual production.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "A scheduling heuristic produces a valid schedule quickly but misses the minimum cost. Is it necessarily useless?",
+    "a": "No; a feasible near-optimal answer may be valuable when exact optimisation is too expensive.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "How can an exact small-case solution help test a heuristic?",
+    "a": "Compare solution quality and correctness on instances where the optimum is known.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.2.2 Computational methods",
+    "q": "Why can a pipeline improve throughput without reducing the latency of one item?",
+    "a": "Different stages process different items simultaneously, but each item still passes through all stages.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is Big O notation used to describe?",
+    "a": "An asymptotic upper bound on growth of resource use.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is constant time complexity?",
+    "a": "O(1): work is bounded independently of input size.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is linear time complexity?",
+    "a": "O(n): work grows proportionally to input size.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is logarithmic time complexity?",
+    "a": "O(log n): work grows with the logarithm of input size.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is quadratic time complexity?",
+    "a": "O(n²): work grows with the square of input size.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is a worst-case analysis?",
+    "a": "Analysis of maximum resource use for inputs of a given size.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is a best-case analysis?",
+    "a": "Analysis of minimum resource use for inputs of a given size.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is an in-place sort?",
+    "a": "A sort using little additional storage relative to the input size, typically constant auxiliary space.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is a comparison sort?",
+    "a": "A sort determining ordering through comparisons of elements.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What is an admissible heuristic in A* search?",
+    "a": "A heuristic that never overestimates the true remaining cost.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What does A*'s g(n) represent?",
+    "a": "Cost of the path from the start to node n.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "What does A*'s h(n) represent?",
+    "a": "Estimated cost from node n to the goal.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why must binary search use an ordered collection?",
+    "a": "The middle comparison determines which half can be discarded.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why is linear search suitable for unsorted data?",
+    "a": "It does not rely on an ordering relationship.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why does merge sort often need extra memory?",
+    "a": "Merging sorted sequences generally uses temporary storage.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why can bubble sort terminate early?",
+    "a": "A complete pass with no swaps indicates the list is sorted.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why does insertion sort shift elements?",
+    "a": "Makes space for the next item at its correct position within the sorted prefix.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why can pivot choice affect quicksort performance?",
+    "a": "It determines how balanced recursive partitions are.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why does depth-first search require tracking visited vertices in cyclic graphs?",
+    "a": "Prevents revisiting cycles indefinitely.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why does Dijkstra select the unsettled node with smallest tentative distance?",
+    "a": "With non-negative weights, that distance can be finalised.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why can A* explore fewer nodes than Dijkstra?",
+    "a": "Its heuristic can prioritise promising routes toward a goal.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why can space complexity affect algorithm choice even if time complexity is better?",
+    "a": "Memory limits may prevent the faster algorithm from running.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "A loop scans n values once and performs constant work per value. Complexity?",
+    "a": "O(n).",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Two nested loops each execute n times. Complexity?",
+    "a": "O(n²).",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "An algorithm halves n repeatedly until it reaches one. Complexity?",
+    "a": "O(log n).",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Insertion sort has sorted prefix [2,5,8] and next value 4. Give resulting prefix.",
+    "a": "[2,4,5,8].",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Merge sorted lists [1,6,9] and [2,4,8]. Give output.",
+    "a": "[1,2,4,6,8,9].",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "A* node P has g=5,h=4; Q has g=2,h=8. Which has lower f=g+h?",
+    "a": "P (9 versus 10).",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Graph edges A-B=2,A-C=7,B-C=3. Shortest A to C distance?",
+    "a": "5 via B.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Why might an O(n) search be preferable to sorting once for a single query on unsorted data?",
+    "a": "Sorting costs at least O(n log n) for typical comparison sorts; one linear scan is cheaper asymptotically.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Compare BFS and DFS when finding a minimum-edge path in an unweighted graph.",
+    "a": "BFS guarantees a shortest path in edge count; DFS may find a longer path first.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "2.3.1 Algorithms",
+    "q": "Explain what happens to A* when h(n)=0 for all nodes.",
+    "a": "It behaves like uniform-cost search, equivalent to Dijkstra's distance-prioritised approach.",
+    "kind": "Challenge"
   }
 ];
