@@ -3589,5 +3589,677 @@ window.QUESTION_BANK=[
     "q": "When is BFS preferable to Dijkstra for shortest paths?",
     "a": "When all edges have equal cost, BFS finds shortest paths by edge count with less overhead.",
     "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Which architecture stores instructions and data in shared memory?",
+    "a": "Von Neumann.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Which architecture separates instruction and data memory?",
+    "a": "Harvard.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What is the Von Neumann bottleneck?",
+    "a": "Limited throughput between CPU and shared memory.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What does the PC usually hold?",
+    "a": "Address of the next instruction to fetch.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What is a register?",
+    "a": "Small fast storage location inside the processor.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What does an opcode specify?",
+    "a": "Operation to perform.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What does an operand specify?",
+    "a": "Data or reference to data used by an instruction.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What is the ALU responsible for?",
+    "a": "Arithmetic and logical operations.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What does the status register store?",
+    "a": "Flags reflecting results or processor state.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Which flag indicates a zero result?",
+    "a": "Zero flag.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What is a cache miss?",
+    "a": "Requested data is not found in cache.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What is a clock cycle?",
+    "a": "One period of the clock signal.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Why can Harvard architecture fetch data and instructions simultaneously?",
+    "a": "Separate memory pathways permit simultaneous accesses.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Why does the PC normally advance during fetch?",
+    "a": "To identify the next sequential instruction.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "How does a jump change execution?",
+    "a": "It replaces the PC with the target address.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Why might larger cache not improve performance?",
+    "a": "The working set may already fit or have little reuse.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Why are registers faster than main memory?",
+    "a": "They are directly within the CPU datapath.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Why are control signals needed as well as addresses?",
+    "a": "They specify and coordinate operations such as reads and writes.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "What happens during instruction decoding?",
+    "a": "Control unit identifies operation and operands and determines control signals.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Why might dependent instructions stall a pipeline?",
+    "a": "The later instruction must wait for the earlier result.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "How does spatial locality help caching?",
+    "a": "Nearby addresses may be accessed soon, so fetching a block helps.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "How does temporal locality help caching?",
+    "a": "Recently accessed values are likely to be reused.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Why can increased clock speed increase heat?",
+    "a": "More switching per second increases power consumption.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "A byte-addressable CPU has 20 address lines. Maximum capacity in MiB?",
+    "a": "1 MiB.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "A 2 GHz CPU averages four cycles per instruction. Instructions per second?",
+    "a": "500 million.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "A one-word instruction is fetched from address 60. Next sequential PC?",
+    "a": "61.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "The ALU subtracts 9 from 9. Which flag is set?",
+    "a": "Zero flag.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "A cache serves 90 of 100 requests. Hit rate?",
+    "a": "90%.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "An ideal four-stage pipeline completes six instructions from empty in how many cycles?",
+    "a": "9.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "STORE writes 23 to address 80. Give MAR and MDR values.",
+    "a": "MAR 80; MDR 23.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "Compare shared and separate memory buses for frequent loads.",
+    "a": "Separate buses permit simultaneous fetch and data access; shared buses contend.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.1 Processor structure",
+    "q": "A high cache hit rate coincides with slow branch-heavy code. Suggest a cause.",
+    "a": "Branch mispredictions can flush pipeline stages.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Expand RISC.",
+    "a": "Reduced instruction set computer.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Expand SISD.",
+    "a": "Single instruction, single data.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is a multicore processor?",
+    "a": "A processor containing multiple execution cores.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Expand GPU.",
+    "a": "Graphics processing unit.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is an instruction format?",
+    "a": "Layout of fields such as opcode and operands.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is load/store architecture?",
+    "a": "Explicit load and store instructions access memory; other operations generally use registers.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is vector processing?",
+    "a": "Operating on multiple elements using vector instructions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is a shader?",
+    "a": "A program performing graphics or related parallel computations.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is instruction-level parallelism?",
+    "a": "Overlapping or simultaneously executing independent instructions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is task-level parallelism?",
+    "a": "Executing independent tasks concurrently.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What is a single-core processor?",
+    "a": "A processor with one execution core.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "What does Flynn's taxonomy classify?",
+    "a": "Architectures by instruction and data streams.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why can fixed-length instructions simplify decoding?",
+    "a": "Instruction boundaries and field positions are predictable.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why might complex instructions need several internal operations?",
+    "a": "They combine multiple elementary actions.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why do multiple cores help when independent applications run?",
+    "a": "Different cores can execute different processes.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why can communication overhead reduce speed-up?",
+    "a": "Time spent coordinating or exchanging data reduces useful work.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why are some computations inherently sequential?",
+    "a": "Each operation needs earlier results.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why are matrix computations suitable for GPUs?",
+    "a": "Many elements undergo similar independent arithmetic.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why can memory bandwidth limit GPU performance?",
+    "a": "Execution units may wait for operands.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why can a simpler instruction set require more instructions?",
+    "a": "Complex operations may need several elementary instructions.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why is power efficiency important on mobile devices?",
+    "a": "Battery capacity and heat dissipation are limited.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why is parallel programming challenging?",
+    "a": "Dependencies and shared state introduce coordination problems.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why can specialist coprocessors reduce CPU workload?",
+    "a": "They execute specialised operations independently or efficiently.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "One instruction adds two vectors of four elements. Flynn category?",
+    "a": "SIMD.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Two cores execute different applications on different inputs. Flynn category?",
+    "a": "MIMD.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "One execution unit runs one instruction stream on one dataset. Flynn category?",
+    "a": "SISD.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Eight independent one-second tasks run on two identical cores without overhead. Duration?",
+    "a": "4 seconds.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Lighting calculations on thousands of independent vertices: suitable hardware?",
+    "a": "GPU.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "A 12-second workload has four serial seconds. Four cores execute the rest ideally. Duration?",
+    "a": "6 seconds.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "An instruction set has 64 opcodes. Minimum opcode bits?",
+    "a": "6.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Why might a GPU have higher throughput but worse latency for a tiny calculation?",
+    "a": "Setup and transfer overhead can dominate.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.2 Processor types",
+    "q": "Eight cores repeatedly update one shared variable. Why might speed-up be poor?",
+    "a": "Synchronisation serialises access.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is an actuator?",
+    "a": "Device converting a control signal to physical action.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is a sensor?",
+    "a": "Device measuring or detecting a physical property.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is an analogue signal?",
+    "a": "Signal varying continuously.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What does ADC mean?",
+    "a": "Analogue-to-digital converter.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What does DAC mean?",
+    "a": "Digital-to-analogue converter.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is volatile storage?",
+    "a": "Storage losing contents without power.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is non-volatile storage?",
+    "a": "Storage retaining contents without power.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is secondary storage?",
+    "a": "Persistent storage outside main working memory.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is seek time?",
+    "a": "Time to position a mechanical head at a required track.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is storage capacity?",
+    "a": "Amount of data a device can hold.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "What is transfer rate?",
+    "a": "Amount of data read or written per unit time.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Is a touchscreen input or output?",
+    "a": "Both.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why is an ADC needed for a microphone?",
+    "a": "Continuous voltages must be represented as digital values.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why can optical media suit distributing fixed content?",
+    "a": "Read-only discs resist alteration and can be cheaply replicated.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why do SSDs have finite write endurance?",
+    "a": "Flash cells degrade with repeated program/erase cycles.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why use wear levelling?",
+    "a": "Spreads writes across flash cells.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why does vibration affect HDDs more than SSDs?",
+    "a": "Mechanical heads and platters can be disrupted.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why is capacity alone insufficient for comparing storage?",
+    "a": "Speed, reliability, durability and cost also matter.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why may an embedded controller need little secondary storage?",
+    "a": "A small fixed program may suffice.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why is a display not normally storage?",
+    "a": "It presents information rather than retaining it for retrieval.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why does a conventional speaker need analogue output?",
+    "a": "It requires a varying electrical signal to reproduce sound.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "How does optical reading differ from magnetic reading?",
+    "a": "Optical uses reflected light; magnetic detects magnetic states.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why keep backups separately from the original computer?",
+    "a": "Theft, fire or failure could otherwise destroy both.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Choose an input device for automatic water-level monitoring.",
+    "a": "Water-level sensor.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Choose an actuator to control water entering a tank.",
+    "a": "Electrically operated valve.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "At 100 MB/s, how long to read 2 GB using decimal units?",
+    "a": "20 seconds.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "How many 8 MB photos fit on 64 GB using decimal units?",
+    "a": "8000.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Choose a device for digitising a paper document.",
+    "a": "Scanner.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Choose an input device for reading printed product codes at a till.",
+    "a": "Barcode scanner.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Choose inexpensive offline storage for hundreds of terabytes.",
+    "a": "Magnetic tape.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Justify storage and input choices for a battery-powered wildlife camera.",
+    "a": "Flash is compact and shock-resistant; motion sensor triggers capture and saves power.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.1.3 Input, output and storage",
+    "q": "Why might a faster drive not help a CPU-bound simulation?",
+    "a": "Most time is spent computing rather than accessing storage.",
+    "kind": "Challenge"
   }
 ];
