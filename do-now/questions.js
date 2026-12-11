@@ -5381,5 +5381,901 @@ window.QUESTION_BANK=[
     "q": "Why do matching hashes not mathematically prove matching inputs?",
     "a": "Collisions are possible.",
     "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is an entity?",
+    "a": "A distinguishable object or concept about which data is stored.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is an attribute in a relational database?",
+    "a": "A named column describing a property.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is a tuple in a relational database?",
+    "a": "A row of attribute values.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is a candidate key?",
+    "a": "A minimal set of attributes uniquely identifying a row.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is an alternate key?",
+    "a": "A candidate key not selected as primary key.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is cardinality in an entity relationship?",
+    "a": "The permitted number of associated instances.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is a flat-file database?",
+    "a": "A database organised as one table or file rather than related tables.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is a DBMS?",
+    "a": "Software managing storage, querying and access to a database.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is a partial dependency?",
+    "a": "A non-key attribute depends on only part of a composite candidate key.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is third normal form?",
+    "a": "2NF with no transitive dependency of non-key attributes on a candidate key, in typical school examples.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What does ACID stand for?",
+    "a": "Atomicity, consistency, isolation, durability.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "What is record locking?",
+    "a": "Preventing conflicting access to a record during an operation.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why should a primary key be unique?",
+    "a": "Each record must be identifiable without ambiguity.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why is a person's name a poor primary key?",
+    "a": "Names may duplicate or change.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why use a composite primary key in a junction table?",
+    "a": "The pair can uniquely identify each relationship.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why does a repeating group violate 1NF?",
+    "a": "A field should hold a single atomic value.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why remove partial dependencies?",
+    "a": "Facts should depend on the whole key, reducing duplication.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why remove transitive dependencies?",
+    "a": "Non-key facts should not depend on other non-key facts in typical 3NF examples.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why might deleting one order from an unnormalised table lose customer details?",
+    "a": "The only copy of those details may be in that order row.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why does a database need access permissions?",
+    "a": "Restrict reading or modifying data according to role.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why does durability matter after committing a transaction?",
+    "a": "Committed changes should survive a failure.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Why use parameterised SQL?",
+    "a": "Separates query structure from user-supplied data and prevents SQL injection.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Write SQL selecting name from Student where year equals 12.",
+    "a": "SELECT name FROM Student WHERE year = 12;",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Write SQL ordering Product rows by price descending.",
+    "a": "SELECT * FROM Product ORDER BY price DESC;",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Write SQL counting records in Book.",
+    "a": "SELECT COUNT(*) FROM Book;",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Write SQL updating stock to 10 for product id 4.",
+    "a": "UPDATE Product SET stock = 10 WHERE id = 4;",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Write SQL deleting Book record id 7.",
+    "a": "DELETE FROM Book WHERE id = 7;",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Write SQL joining Student s and Enrolment e on s.id=e.student_id, selecting s.name.",
+    "a": "SELECT s.name FROM Student s JOIN Enrolment e ON s.id=e.student_id;",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Each order has one customer; customers can place many orders. State relationship.",
+    "a": "One-to-many from Customer to Order.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "OrderLine has key (order_id,product_id) and product_name depends only on product_id. Fix it.",
+    "a": "Move product_name to Product keyed by product_id; retain product_id in OrderLine.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "Two bank updates form one transfer. What if the second fails?",
+    "a": "Atomicity requires rollback of the first update too.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.2 Databases",
+    "q": "A database index speeds searches but slows inserts. Explain.",
+    "a": "Each insertion must also maintain index structures.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Expand LAN.",
+    "a": "Local area network.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Expand WAN.",
+    "a": "Wide area network.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a client-server network?",
+    "a": "Clients request services from servers.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a peer-to-peer network?",
+    "a": "Peers can provide and consume resources without a dedicated central server.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a network switch?",
+    "a": "Device forwarding frames within a network.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a gateway?",
+    "a": "Device or service connecting networks or translating between systems.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a packet header?",
+    "a": "Metadata such as addresses and control information.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a packet payload?",
+    "a": "The data being carried.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What does IP provide?",
+    "a": "Addressing and routing of packets between networks.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What does HTTP provide?",
+    "a": "An application protocol for requesting and transferring web resources.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a firewall?",
+    "a": "System filtering traffic according to rules.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "What is a proxy server?",
+    "a": "Intermediary handling requests on behalf of clients.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why can a star topology be easier to troubleshoot?",
+    "a": "Individual links are isolated at a central device.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why is failure of a star's central switch serious?",
+    "a": "Connected devices may lose their communication path.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why does a mesh tolerate some link failures?",
+    "a": "Alternative paths may remain available.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why use fibre rather than copper for long links?",
+    "a": "Low attenuation and resistance to electromagnetic interference.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why might wireless access be less predictable than wired access?",
+    "a": "Interference, shared channels and signal attenuation affect it.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why do packets contain sequence information in reliable transport?",
+    "a": "Receiver can reconstruct order and detect missing data.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why does a router examine destination IP addresses?",
+    "a": "To choose the next hop toward the destination network.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why use encryption on public wireless networks?",
+    "a": "Protects intercepted traffic from readable disclosure.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why does packet switching not guarantee equal latency?",
+    "a": "Routes, congestion and queuing can vary.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why might a business use client-server architecture?",
+    "a": "Centralised management, backups and access control.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "A 60 MB file is sent at 12 Mbps. Ideal time using decimal units?",
+    "a": "40 seconds.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "A packet reaches a router with two available paths. What information guides forwarding?",
+    "a": "Destination IP and routing table.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Which TCP/IP layer handles routing between networks?",
+    "a": "Internet layer.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Which TCP/IP layer includes HTTP?",
+    "a": "Application layer.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Which transport protocol suits loss-tolerant low-delay voice?",
+    "a": "UDP.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "A switch connects 10 PCs to one centre. Identify topology.",
+    "a": "Star.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "A company links offices in different cities. Network category?",
+    "a": "WAN.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "A video call stalls despite high nominal bandwidth. Suggest two reasons.",
+    "a": "Packet loss, jitter, congestion or high latency.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Compare peer-to-peer and client-server backup control.",
+    "a": "Central server enables consistent backup policy; peer-to-peer may require individual device management.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.3 Networks",
+    "q": "Why does HTTPS not mean a website is trustworthy in every respect?",
+    "a": "It protects transport and authenticates a domain, not the truth or safety of its content.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is a hyperlink?",
+    "a": "A reference linking to another resource or location.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is an HTML element?",
+    "a": "A structural unit represented by tags and content where appropriate.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is an HTML attribute?",
+    "a": "Additional information or configuration on an element.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is a CSS selector?",
+    "a": "Pattern identifying elements to style.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is an external stylesheet?",
+    "a": "A separate CSS file linked from documents.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is the DOM?",
+    "a": "An object representation of document structure.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is an event handler?",
+    "a": "Code invoked in response to an event.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is a web server?",
+    "a": "Software or machine serving web resources.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is a browser?",
+    "a": "Client software requesting and displaying web resources.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is PageRank based on at a high level?",
+    "a": "The link graph and relative importance of linking pages.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is a cookie?",
+    "a": "Small data stored by a browser and associated with a site.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "What is a web form?",
+    "a": "Controls for collecting and submitting user input.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why use external rather than repeated inline styles?",
+    "a": "Shared styling is easier to maintain and reuse.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why give images meaningful alt text?",
+    "a": "Supports accessibility when images cannot be perceived.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why use client-side scripting for immediate interface feedback?",
+    "a": "Avoids a network round trip for simple interactions.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why put sensitive calculations on the server?",
+    "a": "Client code and requests can be inspected or altered.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why does a search engine need crawling as well as indexing?",
+    "a": "Crawling discovers pages; indexing makes their contents searchable.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why may a search engine ignore some pages?",
+    "a": "Access restrictions, duplicates or discovery limitations.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why can links from authoritative pages influence ranking?",
+    "a": "They provide evidence of relative importance in link-based algorithms.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why use HTTPS for submitted forms?",
+    "a": "Protects submitted data in transit.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why should HTML be semantic rather than purely visual?",
+    "a": "Structure assists browsers, search engines and assistive technology.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why might browser caching accelerate page loading?",
+    "a": "Previously fetched resources can be reused.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Write HTML linking to notes.html with label Notes.",
+    "a": "<a href=\"notes.html\">Notes</a>",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Write HTML for an image photo.png with alternative text Lake.",
+    "a": "<img src=\"photo.png\" alt=\"Lake\">",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Write CSS setting all paragraphs to blue.",
+    "a": "p { color: blue; }",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Which selector targets id menu?",
+    "a": "#menu",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Which selector targets class warning?",
+    "a": ".warning",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Write JavaScript assigning the number 5 to a variable score.",
+    "a": "let score = 5;",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "A user clicks a button and a local counter increments. Identify processing location.",
+    "a": "Client-side, if browser JavaScript performs it.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "A shopping site calculates prices in the browser. Why recheck on server?",
+    "a": "Client requests can be manipulated; server must enforce authoritative prices.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "Why is counting incoming links alone a weak ranking method?",
+    "a": "Links differ in relevance and authority and can be artificially inflated.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.3.4 Web technologies",
+    "q": "A website works visually but uses divs for every heading. Explain accessibility impact.",
+    "a": "Assistive technologies may not identify heading structure and navigation.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is an integer?",
+    "a": "A whole number, positive, negative or zero.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is a real data type?",
+    "a": "A type representing real-number approximations including fractions.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is a character data type?",
+    "a": "A type representing a single character.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is a string?",
+    "a": "An ordered sequence of characters.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is a bitwise mask?",
+    "a": "A bit pattern used with logical operations to select or modify bits.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is a logical shift?",
+    "a": "Moving bits while filling vacated positions with zeros.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is a hexadecimal digit?",
+    "a": "One symbol representing a value from 0 to 15.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is overflow in signed arithmetic?",
+    "a": "A result outside the representable signed range.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is precision?",
+    "a": "Degree of detail or number of significant bits in a representation.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is range?",
+    "a": "Interval of representable values.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is ASCII?",
+    "a": "A character encoding originally using seven bits.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "What is Unicode?",
+    "a": "A standard assigning code points to characters across writing systems.",
+    "kind": "Recall"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why use hexadecimal for binary values?",
+    "a": "One hex digit represents four bits, giving compact readable notation.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why does unsigned 8-bit arithmetic not represent negatives?",
+    "a": "All bits contribute non-negative place values.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why does two's complement have one more negative than positive value?",
+    "a": "Zero uses one non-negative representation and the highest bit has negative weight.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why does an arithmetic right shift preserve the sign?",
+    "a": "Vacated high bits are filled with copies of the sign bit.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why may a left shift lose information?",
+    "a": "Bits shifted beyond the available width are discarded.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why use AND with a mask?",
+    "a": "Clears unwanted bits while preserving selected ones.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why use OR with a mask?",
+    "a": "Sets selected bits without clearing other bits.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why use XOR with a mask?",
+    "a": "Toggles selected bits.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why does fixed point have uniform spacing?",
+    "a": "The radix point is fixed, so the least significant bit always has the same weight.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why does Unicode not necessarily mean every character occupies the same number of bytes?",
+    "a": "Encoding schemes such as UTF-8 use variable-length representations.",
+    "kind": "Explain"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Convert hexadecimal 3F to denary.",
+    "a": "63.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Add 8-bit binary 00010111 and 00001001.",
+    "a": "00100000.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Calculate 10110110 AND 00001111.",
+    "a": "00000110.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Calculate 10110000 OR 00000101.",
+    "a": "10110101.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Calculate 11001100 XOR 11110000.",
+    "a": "00111100.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Arithmetic right shift 11110000 by two in 8-bit two's complement.",
+    "a": "11111100.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Normalise positive mantissa 0.0110 with exponent 3.",
+    "a": "0.1100 with exponent 2.",
+    "kind": "Apply"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "A signed 8-bit addition adds 100 and 60. Explain overflow.",
+    "a": "160 exceeds 127; the stored 8-bit result wraps to -96.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "A format has mantissa 1.0100 and exponent 0010, both two's complement. Evaluate.",
+    "a": "(-1+0.25) × 4 = -3.",
+    "kind": "Challenge"
+  },
+  {
+    "level": "A Level",
+    "topic": "1.4.1 Data types",
+    "q": "Why is equality testing on calculated floating-point values sometimes unreliable?",
+    "a": "Rounding errors can make mathematically equal results differ in stored representation.",
+    "kind": "Challenge"
   }
 ];
