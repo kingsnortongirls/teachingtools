@@ -56,7 +56,7 @@ const $=id=>document.getElementById(id),bank=window.QUESTION_BANK.slice();let se
 const level=()=> $('year').value;
 // Generate numerical variants with exact answers. These are separate from authored questions.
 for(const lev of ['8','GCSE','A Level']){const topic=lev==='8'?'U3 Binary and instruction sets':lev==='GCSE'?'1.2 Memory and storage':'1.4.1 Data types';for(let n=5;n<=31;n++){bank.push({level:lev,topic,q:'Convert '+n+' (denary) to 8-bit binary.',a:n.toString(2).padStart(8,'0'),kind:'Apply / explain'});bank.push({level:lev,topic,q:'Convert '+n.toString(2).padStart(8,'0')+' (binary) to denary.',a:String(n),kind:'Apply / explain'})}}
-for(const lev of ['9','GCSE','A Level']){const topic=lev==='9'?'U3 Python next steps':lev==='GCSE'?'2.2 Programming fundamentals':'2.2.1 Programming techniques';for(let n=2;n<=9;n++){bank.push({level:lev,topic,q:'What is printed?\n total = 0\n for i in range('+n+'):\n     total += i\n print(total)',a:String(n*(n-1)/2),kind:'Apply / explain'})}}
+for(const lev of ['9','GCSE','A Level']){const topic=lev==='9'?'U3 Python next steps':lev==='GCSE'?'2.2 Programming fundamentals':'2.2.1 Programming techniques';for(let n=2;n<=9;n++){bank.push({level:lev,topic,q:'What is printed?\ntotal = 0\nfor i in range('+n+'):\n    total += i\nprint(total)',a:String(n*(n-1)/2),kind:'Apply / explain'})}}
 function topics(){return [...new Set(bank.filter(x=>x.level===level()).map(x=>x.topic))]}
 function updateTopics(){ $('topic').replaceChildren(...topics().map(t=>new Option(t,t)));generate()}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
