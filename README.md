@@ -1,16 +1,30 @@
 # KNGS Computer Science | Teaching Tools
 
-A collection of 33 browser-based Computer Science learning labs for KS3, GCSE OCR J277 and A Level OCR H446.
+A collection of 38 browser-based Computer Science learning labs for KS3, GCSE OCR J277 and A Level OCR H446.
 
 ## Student website
 
 https://kingsnortongirls.github.io/teachingtools/
+
+## JavaScript Lab · OCR A Level H446
+
+[Course](https://kingsnortongirls.github.io/teachingtools/javascript-lab/) · [Try a boundary task](https://kingsnortongirls.github.io/teachingtools/javascript-lab/#lesson/8/5) · [Cinema project](https://kingsnortongirls.github.io/teachingtools/javascript-lab/#lesson/20/1)
+
+The 20 lessons focus on the JavaScript part of 1.3.4(a) and Appendix 5d, with selected links to 1.3.4(d), data structures and 2.2.1. See the [OCR H446 specification](https://www.ocr.org.uk/Images/170844-specification-accredited-a-level-gce-computer-science-h446.pdf). All tasks and practice marks are original. This is formative practice, with solutions and checks available in the browser.
+
+* Use **Copy link** on any lesson step to set work. Students can try predictions, edit examples, complete guided gaps, run their own code, mark it and finish with two exam checks. The final project has six groups of tests. These test observable behaviour. Ask students to justify their algorithm and show their loop.
+* The playground, syntax reference, trace trainer and timed practice are available from the top navigation. The restricted playground models common DOM operations and captures text output. It cannot run an arbitrary website. Use Web Development Studio for broader HTML and CSS projects.
+* Student drafts and results live in this browser. **My progress** exports or imports the course and playground. Timed sets stay on the current device. Clear the lab after exporting on a shared browser profile. Use fictional data. Optional name and class fields are for printing only.
+* Print a lesson or course report on A4 at 100% without browser headers or footers. Long student listings or output may continue onto another page.
+* Serve the repository root over HTTP for local testing. The lab uses vanilla browser APIs and the existing shared assets. The runner creates a temporary sandboxed frame and time-limited worker with network requests disabled. It supports synchronous programs, a small simulated document, and numeric function results. The lab is designed for classroom work in a current browser with blob workers enabled.
+* Lesson content, reference solutions and input generators are in `javascript-lab/course.js`. Keep lesson IDs stable for links and saved work. Run the regression checks using **node javascript-lab/test.cjs** from the repository root with Node 20 or newer.
 
 ## Repository layout
 
 ```text
 teachingtools/
 ├── index.html                 # Searchable home and year-group filters
+├── javascript-lab/            # Twenty H446 programming lessons and practice tools
 ├── favicon.svg
 ├── assets/
 │   ├── style.css              # Shared responsive styles
