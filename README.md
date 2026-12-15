@@ -1,10 +1,24 @@
 # KNGS Computer Science | Teaching Tools
 
-A collection of 38 browser-based Computer Science learning labs for KS3, GCSE OCR J277 and A Level OCR H446.
+A collection of 39 browser-based Computer Science learning labs for KS3, GCSE OCR J277 and A Level OCR H446.
 
 ## Student website
 
 https://kingsnortongirls.github.io/teachingtools/
+
+## Python Project Lab · Five Rounds · OCR GCSE J277
+
+[Course](https://kingsnortongirls.github.io/teachingtools/python-project/) · [Game brief](https://kingsnortongirls.github.io/teachingtools/python-project/#brief) · [Teacher guide](https://kingsnortongirls.github.io/teachingtools/python-project/#teacher)
+
+A 20-hour scheme built around a two-player dice game, adapted from [the former J276 task 2](https://www.ocr.org.uk/Images/503195-programming-project-tasks-june-2019-and-june-2020.pdf#page=4). The timetable is a local choice. [J277 practical programming](https://www.ocr.org.uk/administration/general-qualifications/assessment/computer-science-programming-skills/) requires opportunities to design, write, test and refine programs. The centre remains responsible for its Practical Programming Statement.
+
+* Each one-hour session includes a Do Now, example, prediction, design notes, a Python function, automatic tests, feedback, a stretch task and an exit ticket. Use **Copy link** to set a step. The teacher guide has a printable four-block plan.
+* Local checks supply earlier functions. **My game** combines the student's own functions, supports scripted integration checks and runs a complete interactive game. The downloaded Python 3 file uses a working-directory scores.txt file. In-browser runs use a virtual file and replay a seeded sequence up to each input prompt. Use fictional aliases and PINs only.
+* The lab is for formative practice. Test results describe observed behaviour. Check algorithm choice, written work and independence separately. The model can be viewed. Completion does not certify hours or substitute for a centre declaration.
+* Progress, code, test records and scores are local to the browser profile. Export the JSON backup before changing device or clearing a shared profile. The portfolio supports A4 printing. Extended code or reflection may continue on another page.
+* Serve the repository root over HTTP. The lab uses ../assets/lab-suite.js and the common layout in ../javascript-lab/lab.css. It fetches the bundled interpreter on first use and runs synchronous Python in a fresh, time-limited worker in a sandboxed frame. A browser with WebAssembly and local workers is needed. MicroPython covers the project language features, with fewer libraries than desktop CPython.
+* The two unchanged interpreter files in python-project/runtime come from [@micropython/micropython-webassembly-pyscript 1.29.0-6](https://www.npmjs.com/package/@micropython/micropython-webassembly-pyscript/v/1.29.0-6). [MicroPython licence](python-project/runtime/LICENSE.txt). The browser adapter prepares the module for a classic worker in memory.
+* Maintainers can run **node python-project/test.cjs** with Node 20+ and Python 3 available to check the trusted course examples and test bank. The checks use temporary directories and never run student submissions.
 
 ## JavaScript Lab · OCR A Level H446
 
@@ -24,6 +38,7 @@ The 20 lessons focus on the JavaScript part of 1.3.4(a) and Appendix 5d, with se
 ```text
 teachingtools/
 ├── index.html                 # Searchable home and year-group filters
+├── python-project/            # GCSE Python project and local interpreter
 ├── javascript-lab/            # Twenty H446 programming lessons and practice tools
 ├── favicon.svg
 ├── assets/
@@ -68,7 +83,7 @@ Student tool: https://kingsnortongirls.github.io/teachingtools/networks/
 ## Design principles
 
 - No sign-in or student data collection.
-- No third-party JavaScript, trackers, packages or build step.
+- No trackers, CDN requests for code, package installation or build step for students. The Python Project Lab includes a local copy of the MicroPython interpreter.
 - Static HTML, CSS and JavaScript, hosted through GitHub Pages.
 - Responsive, keyboard-accessible controls and labelled activities.
 - Examples and simulated behaviour are pedagogical models, not production-grade emulators.
