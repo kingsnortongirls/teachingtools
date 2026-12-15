@@ -1,10 +1,20 @@
 # KNGS Computer Science | Teaching Tools
 
-A collection of 39 browser-based Computer Science learning labs for KS3, GCSE OCR J277 and A Level OCR H446.
+A collection of 40 browser-based Computer Science learning labs for KS3, GCSE OCR J277 and A Level OCR H446.
 
 ## Student website
 
 https://kingsnortongirls.github.io/teachingtools/
+
+## Touch Typing Lab
+
+[Open the lab](https://kingsnortongirls.github.io/teachingtools/touch-typing/) · [Preview the certificate](https://kingsnortongirls.github.io/teachingtools/touch-typing/?preview=certificate)
+
+Use a physical UK keyboard. Lessons begin with the home keys and progress to programming. Correct a mistake by pressing the expected key. Each character counts once for accuracy, even after a correction. Accuracy of 85%, 90% and 95% earns one, two and three stars respectively. A teacher can set a higher pass mark for a shared lesson link.
+
+Complete all 60 lessons to choose Mr Willis or Mr Goddard and create a personalised A4 certificate. The sign-offs are decorative lettering. The certificate uses the mean of the best lesson percentages when the course is first completed. Timed tests award separate certificates. Reopen awards from My progress.
+
+One browser profile holds one learner's local record. Download a progress file before changing computers and clear the local record on shared browsers. The teacher view can summarise selected files locally. No names or passages are included in progress exports. Results are self-reported.
 
 ## Python Project Lab · Five Rounds · OCR GCSE J277
 
@@ -165,6 +175,7 @@ Eight additional standalone browser activities have been added to the searchable
 | Web Development Studio (`web-studio/`) | KS3, GCSE enrichment | HTML, CSS, JS editor and sandboxed preview with project prompts and export |
 | Python Turtle Playground (`python-turtle/`) | KS3, GCSE enrichment | Local turtle-style educational **subset** with lines, turns and bounded repeat blocks; not full Python |
 | Algorithm-a-Day (`algorithm-a-day/`) | GCSE, A Level | Local-date-selected original pseudocode questions with hints and explanations |
+| Touch Typing Lab (`touch-typing/`) | KS3, GCSE, A Level | UK keyboard, 60 lessons, targeted practice, six games, speed tests and certificates |
 | Typing Challenge (`typing-challenge/`) | KS3 | Typing passages, accuracy, time and approximate WPM |
 | Character Encoding Lab (`character-encoding/`) | KS3, GCSE | ASCII questions; Unicode code points and real UTF-8 bytes via TextEncoder |
 
