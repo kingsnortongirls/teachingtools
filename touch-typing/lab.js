@@ -603,6 +603,194 @@ function drill(letters, limit) {
     limit,
   });
 }
+
+// Imported from the original Typing Challenge. Optional practice, not course requirements.
+const legacyPassages = [
+  {
+    "name": "Home-row basics",
+    "stage": "KS3",
+    "lines": [
+      "asdf jkl; asdf jkl; asdf jkl;",
+      "sad lad flask; ask a dad;",
+      "all lads fall; ask a lass;",
+      "jads fads; a sad lad;",
+      "add a salad; ask dad;"
+    ]
+  },
+  {
+    "name": "Short common words",
+    "stage": "KS3",
+    "lines": [
+      "the and you can type with care",
+      "read the words and take your time",
+      "this small task builds steady skill",
+      "short words help me type well",
+      "keep your eyes on the screen"
+    ]
+  },
+  {
+    "name": "Sentences",
+    "stage": "KS3",
+    "lines": [
+      "The computer is ready for the next lesson.",
+      "I will check the spelling before I finish.",
+      "Practise slowly until your typing is accurate.",
+      "A clear sentence includes capital letters.",
+      "Good habits help you work confidently."
+    ]
+  },
+  {
+    "name": "Capital letters",
+    "stage": "KS3",
+    "lines": [
+      "My School Is KNGS and I Like Computing.",
+      "Python Uses Variables and Functions.",
+      "We Learn About Data, Networks and Code.",
+      "Careful Typing Builds Accuracy and Speed.",
+      "Today I Will Check Every Capital Letter."
+    ]
+  },
+  {
+    "name": "Numbers",
+    "stage": "KS3",
+    "lines": [
+      "123 456 789 012 345 678 901",
+      "There are 8 bits in 1 byte.",
+      "The values are 12, 24, 36 and 48.",
+      "Room 204 has 28 computers.",
+      "The total is 100 after adding 40 and 60."
+    ]
+  },
+  {
+    "name": "Punctuation",
+    "stage": "KS3",
+    "lines": [
+      "Wait, check: is the answer correct?",
+      "Why did it stop? Try again!",
+      "Use commas, full stops, and colons.",
+      "Remember: a list can include 1, 2, 3.",
+      "She asked, 'What is the result?'"
+    ]
+  },
+  {
+    "name": "Computer Science terms",
+    "stage": "KS3",
+    "lines": [
+      "Binary numbers use zeros and ones.",
+      "An algorithm is a clear set of steps.",
+      "A network connects devices together.",
+      "A variable stores a value in memory.",
+      "An operating system manages resources."
+    ]
+  },
+  {
+    "name": "GCSE terminology",
+    "stage": "GCSE",
+    "lines": [
+      "The CPU executes the fetch-decode-execute cycle.",
+      "RAM is volatile and ROM is non-volatile.",
+      "Encryption protects data during transmission.",
+      "A firewall filters incoming network traffic.",
+      "Secondary storage retains data without power."
+    ]
+  },
+  {
+    "name": "Code symbols 1",
+    "stage": "GCSE",
+    "lines": [
+      "print(\"Hello KNGS\")",
+      "score = 10 + 5",
+      "if age >= 16:",
+      "for i in range(5):",
+      "total = (a + b) * 2"
+    ]
+  },
+  {
+    "name": "Code symbols 2",
+    "stage": "GCSE",
+    "lines": [
+      "while count < 10:",
+      "data = [2, 4, 6, 8]",
+      "def square(x):",
+      "return x * x",
+      "result = scores[0]"
+    ]
+  },
+  {
+    "name": "Functions and logic",
+    "stage": "GCSE",
+    "lines": [
+      "def add(a, b): return a + b",
+      "if ready and not paused:",
+      "for item in items: print(item)",
+      "value = int(input('Number: '))",
+      "print(len('computer'))"
+    ]
+  },
+  {
+    "name": "Longer explanations",
+    "stage": "GCSE",
+    "lines": [
+      "A Boolean expression evaluates to either True or False.",
+      "Binary search requires a sorted list before it can start.",
+      "A syntax error prevents code from being parsed correctly.",
+      "Validation checks that data meets the expected rules.",
+      "Each iteration of a loop repeats a defined set of instructions."
+    ]
+  },
+  {
+    "name": "Advanced coding",
+    "stage": "A Level",
+    "lines": [
+      "class Student: def __init__(self, name):",
+      "items = {1: 'one', 2: 'two'}",
+      "lambda x: x * x",
+      "result = [x for x in range(10) if x % 2 == 0]",
+      "def gcd(a, b): return gcd(b, a % b) if b else a"
+    ]
+  },
+  {
+    "name": "Data structures",
+    "stage": "A Level",
+    "lines": [
+      "A stack uses last-in-first-out ordering.",
+      "A queue uses first-in-first-out ordering.",
+      "A binary search tree stores ordered nodes.",
+      "Hash tables map keys to storage locations.",
+      "Linked lists connect nodes through references."
+    ]
+  },
+  {
+    "name": "Extended challenge",
+    "stage": "A Level",
+    "lines": [
+      "An efficient algorithm uses appropriate data structures and avoids unnecessary operations.",
+      "Time complexity describes how operation counts grow as the input size increases.",
+      "The processor retrieves instructions from memory and executes them using its registers.",
+      "Networks divide messages into packets that can travel across different routes.",
+      "Object-oriented programming groups attributes and methods into reusable classes."
+    ]
+  }
+];
+function passageOptions(){
+ const g=legacyPassages[Number($('passageGroup').value)];
+ $('passagePick').innerHTML=g.lines.map((_,i)=>'<option value="'+i+'">Passage '+(i+1)+'</option>').join('');
+ passagePreview();
+}
+function passagePreview(){
+ const g=legacyPassages[Number($('passageGroup').value)];
+ $('passagePreview').textContent=g.lines[Number($('passagePick').value)];
+}
+function passageRun(all=false){
+ const g=legacyPassages[Number($('passageGroup').value)];
+ const lines=all?g.lines:[g.lines[Number($('passagePick').value)]];
+ if(!lines.every(validate))return;
+ start({type:'practice',name:g.name,tag:g.stage+' · Computing passages',tip:'Focus on first-try accuracy and return your fingers to the home row.',lines});
+}
+function passageBox(){
+ return '<section class="card"><h2>Computing passage challenge</h2><p>75 passages across 15 levels, from home-row basics to A Level programming. Optional practice contributes to your typing statistics without changing the 60-lesson course.</p><label>Level<select id="passageGroup" onchange="passageOptions()">'+legacyPassages.map((g,i)=>'<option value="'+i+'">'+(i+1)+'. '+esc(g.name)+' · '+esc(g.stage)+'</option>').join('')+'</select></label><label>Passage<select id="passagePick" onchange="passagePreview()">'+legacyPassages[0].lines.map((_,i)=>'<option value="'+i+'">Passage '+(i+1)+'</option>').join('')+'</select></label><p id="passagePreview">'+esc(legacyPassages[0].lines[0])+'</p><div class="row"><button class="primary" onclick="passageRun()">Start passage</button><button onclick="passageRun(true)">Practise all five</button></div></section>';
+}
+
 function practice() {
   let w = weak().join('');
   $('main').innerHTML =
@@ -611,7 +799,7 @@ function practice() {
  <label>Time<select id="length"><option value="0">Untimed</option><option value="30">30 seconds</option><option value="120">2 minutes</option></select></label>
  <button class="primary" onclick="drill(clean($('letters').value).replaceAll(' ',''),+$('length').value)">Start drill →</button></section>
  <section class="card"><h2>Keyboard drills</h2><p>Choose a group of keys to explore with the hand guide.</p><div class="stack">${['asdfghjkl;', 'qwertyuiop', 'zxcvbnm', '1234567890'].map((s, i) => `<button onclick="drill('${s}')">${['Home row', 'Top row', 'Bottom row', 'Number row'][i]} →</button>`).join('')}</div></section></div>` +
-    customBox();
+    passageBox() + customBox();
 }
 function customBox() {
   return `<section class="card"><h2>Custom text</h2><p>Paste a passage or definition here. Line breaks become spaces. Leave out personal information.</p>
@@ -870,6 +1058,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const l = Number(new URLSearchParams(location.search).get('lesson'));
   go(0, l >= 1 && l <= 60 && Number.isInteger(l) ? l - 1 : profile.current);
   if (!l && done() === 60) go(4);
+  if (new URLSearchParams(location.search).get('practice') === 'passages') { go(1); $('passageGroup')?.focus(); }
   if (new URLSearchParams(location.search).get('preview') === 'certificate') {
     go(5);
     sampleAward();
