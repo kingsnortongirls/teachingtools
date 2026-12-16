@@ -1,10 +1,16 @@
 # KNGS Computer Science | Teaching Tools
 
-A collection of 40 browser-based Computer Science learning labs for KS3, GCSE OCR J277 and A Level OCR H446.
+A collection of browser-based Computer Science learning labs for KS3, GCSE OCR J277 and A Level OCR H446.
 
 ## Student website
 
 https://kingsnortongirls.github.io/teachingtools/
+
+## Year 8 Christmas Task
+
+[Open the activity](https://kingsnortongirls.github.io/teachingtools/year-8-christmas-task/) · Programming · KS3 · 30 to 40 minutes
+
+Pupils use the Scratch Pen extension to draw a tree, trunk, star and decorations. The guide includes editor screenshots, block diagrams, animated previews, a coordinate picker, four optional challenges and an exit ticket. Run the project in Scratch and save the .sb3 file there. The guide stores completed steps for the current tab session only.
 
 ## Touch Typing Lab
 
